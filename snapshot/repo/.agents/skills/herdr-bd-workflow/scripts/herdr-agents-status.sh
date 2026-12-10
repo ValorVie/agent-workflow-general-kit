@@ -150,6 +150,12 @@ if (( ${#DIGEST[@]} )); then
 		else queue_result="⚠ PR 清單檢查失敗：$queue_result"; fi
 		[[ -n $queue_result ]] && sweep+=$'\n'"$queue_result"
 	fi
+	ticket_script=$(dirname "$BG")/tools/ticket-flow/ticket_flow.py
+	if [[ -f $ticket_script ]]; then
+		if ticket_result=$(run_timeout 60 "${PY[@]}" "$ticket_script" digest 2>&1); then :
+		else ticket_result="⚠ 工單狀態摘要失敗：$ticket_result"; fi
+		[[ -n $ticket_result ]] && sweep+=$'\n'"$ticket_result"
+	fi
 	[[ -n $sweep ]] && SWEEP=(--digest-extra "$sweep")
 fi
 [[ -f $JSONL ]] && "${PY[@]}" "$(dirname "$(readlink -f "$0")")/beads_waiting.py" --jsonl "$src" --agents "$agents_json" \

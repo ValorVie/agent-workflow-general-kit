@@ -51,7 +51,7 @@
 - `K/scripts/worktree-sweep.py` 的 `apply()` 拿來源專案的絕對路徑決定要不要推備份分支。沒合併的工作樹怎麼備份、缺金鑰會怎樣，見 `docs/19-worktree-cleanup.md`。
 - `K/scripts/worktree-sweep.py` 的 `ALLOWED` 列出可以直接清掉的目錄名，其中 `.codeindex` 是來源專案一個可以重建的索引目錄的代稱：換成自己可以重建的目錄或拿掉。`K/scripts/tests/worktree_multi_repo_selftest.py` 用同一個名稱，要一起改。
 
-連動：`K/scripts/herdr-agents-status.sh` 出每日清單時，也就是帶 `--digest` 時，一定會呼叫 `worktree-sweep.py --digest`，在設定 `SWEEP` 的那一段。設定檔不存在或讀不了時，每日清單會多一行「⚠ 工作樹檢查失敗」，其餘內容照出。
+連動：`K/scripts/herdr-agents-status.sh` 出每日清單時，也就是帶 `--digest` 時，一定會呼叫 `worktree-sweep.py --digest`，在設定 `SWEEP` 的那一段。設定檔不存在或讀不了時，每日清單會多一行「⚠ 工作樹檢查失敗」，其餘內容照出。同一段另有兩個呼叫，只在目標專案放了來源專案那一層的程式時才執行：`./tools/merge-deploy/queue_health.py` 與 `./tools/ticket-flow/ticket_flow.py`，檔案存在才呼叫。只裝通用版時沒有這兩支，這兩段不會執行，不用處理。
 
 請交辦的人選：不用就不放設定檔，接受那一行警告；要用就照下表自己寫。下表讀自程式，沒有在新專案試過。
 

@@ -2,6 +2,30 @@
 
 新的在最上面。來源提交就是版本：拿目標專案安裝紀錄 `./docs/agents/workflow-kit-install.md` 記的來源提交，找出它之後的每一筆，照「已經照這個 kit 裝過的環境要做的事」逐筆做。條目前面的〔〕寫去處；通用選用寫組名。
 
+## 2026-12-10　來源 90b16a6e..8cef9ac6
+
+### 新增
+
+- 沒有。
+
+### 改動
+
+- 〔排程與撈漏〕定時檢查 `K/scripts/herdr-agents-status.sh`：產生每日清單時，目標專案有 `./tools/ticket-flow/ticket_flow.py` 才呼叫它的 `digest`，把結果附在清單後面，逾時 60 秒；失敗時清單多一段「⚠ 工單狀態摘要失敗」，後面接那支程式的輸出。這支程式屬於來源專案那一層，通用版沒有它，沒有時這一段不會執行。寫法和同一段呼叫 `./tools/merge-deploy/queue_health.py` 的方式相同，只差逾時的秒數與參數。
+- 〔通用核心〕`README.md` 不再寫來源提交的編號與「第一版」，只指到 `SOURCE.md` 與這份紀錄；`docs/14b-known-issues-docs-unverified.md` 沒有收的清單，開頭的個數從 39 更正為 38，表的各列加起來本來就是 38，檔頭寫明「這一版」指 `SOURCE.md` 記的提交。
+- 〔排程與撈漏〕`docs/11b-adjustments-optional.md` 的「連動」補一句：定時檢查出每日清單的那一段另有兩個呼叫，檔案存在才執行，只裝通用版時不用處理。
+
+### 拿掉
+
+- 沒有。
+
+### 已經照這個 kit 裝過的環境要做的事
+
+- 啟用了「排程與撈漏」的環境：把 `snapshot/repo/.agents/skills/herdr-bd-workflow/scripts/herdr-agents-status.sh` 換成這一版。沒有啟用的不用動。
+
+### 這次沒有驗證的
+
+- 新的那一段沒有在目標專案實際跑過。
+
 ## 2026-12-10　來源 第一版..90b16a6e
 
 通用版的第一版。在這之前只有一個 kit `agent-workflow-kit`，上一次對到來源提交 `70c30eab`（2026-12-08）；這次把它拆成通用版與來源專案那一層。下面的「新增」與「改動」是和那個舊 kit 比。

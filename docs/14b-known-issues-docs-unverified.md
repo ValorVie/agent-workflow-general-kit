@@ -1,6 +1,6 @@
 # 已知問題：文件、引用與沒有驗證的
 
-這一份是 `docs/14-known-issues.md` 的後半，對照的也是來源提交 `90b16a6e` 的通用版快照。
+這一份是 `docs/14-known-issues.md` 的後半。內容從來源提交 `90b16a6e` 的通用版快照寫起，之後每次同步只改有變的段落；寫「這一版」的地方指 `SOURCE.md` 記的那個提交。
 
 `K/` 代表 `snapshot/repo/.agents/skills/herdr-bd-workflow/`。
 
@@ -28,7 +28,7 @@
 uv run --python 3.14 --no-project python tools/scan_missing_refs.py
 ```
 
-來源提交 `90b16a6e` 的結果是 39 個路徑：
+這一版快照的結果是 38 個路徑：
 
 | 被引用的路徑 | 個數 | 誰引用它 | 為什麼沒有收 |
 |---|---:|---|---|
