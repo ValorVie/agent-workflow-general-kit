@@ -1,0 +1,17 @@
+# 來源 repo 裡會出現工作流元件的位置。kit_check.py changes 只在這些位置底下找「沒有列涵蓋的路徑」。
+# 一行一個：目錄以 / 結尾，檔案寫完整的相對路徑。
+.agents/
+.claude/
+.codex/
+.beads/
+.background-task/
+docs/agents/
+tools/
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+INSTRUCTIONS.md
+skills-lock.json
+.ai-dev-project.yaml
+.beads-lens.json
+.prime/

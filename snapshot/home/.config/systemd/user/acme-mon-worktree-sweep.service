@@ -1,0 +1,13 @@
+# generated-by: herdr-bd-workflow monitor.py
+# root: /home/repo_owner_acct/acme-arch/.background-task
+[Unit]
+Description=監控 worktree-sweep
+
+[Service]
+Type=oneshot
+Environment="BACKGROUND_TASK_ROOT=/home/repo_owner_acct/acme-arch/.background-task"
+Environment="PATH=/home/execuser/.local/bin:/usr/local/bin:/usr/bin:/bin"
+Environment="ACME_BASE_ARCHIVE_KEY=/home/execuser/.config/example-secrets/archive-key-a"
+Environment="ACME_ARCHIVE_KEY=/home/execuser/.config/example-secrets/archive-key-b"
+Environment="ACME_ARCHIVE_KNOWN_HOSTS=/home/execuser/.config/example-secrets/archive-known-hosts"
+ExecStart=/home/execuser/.local/share/uv/python/cpython-3.14-linux-x86_64-gnu/bin/python3.14 /home/repo_owner_acct/acme-arch/.agents/skills/herdr-bd-workflow/scripts/monitor.py run worktree-sweep

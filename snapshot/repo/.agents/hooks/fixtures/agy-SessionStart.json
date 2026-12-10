@@ -1,0 +1,13 @@
+{
+  "artifactDirectoryPath": "/work/artifacts",
+  "conversationId": "bd7dc7cc-0a45-4503-81a5-ea8bccf2b5ce",
+  "cwd": "/work/repo",
+  "hookEventName": "SessionStart",
+  "lastUserInput": "（測試用的提問）",
+  "modelName": "gemini-4-neon-medium",
+  "rootConversationId": "bd7dc7cc-0a45-4503-81a5-ea8bccf2b5ce",
+  "transcriptPath": "/work/brain/transcript_full.jsonl",
+  "workspacePaths": [
+    "/work/repo"
+  ]
+}

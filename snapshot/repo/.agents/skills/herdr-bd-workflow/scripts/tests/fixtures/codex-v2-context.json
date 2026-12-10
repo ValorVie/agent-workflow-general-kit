@@ -1,0 +1,23 @@
+[
+  {
+    "t": "12:10:37",
+    "session_id": "01a15781-01b1-7cf0-86c2-cbfa89ff9876",
+    "transcript_path": "/home/execuser/.codex/sessions/2026/10/20/rollout-2026-10-20T12-10-34-01a15781-01b1-7cf0-86c2-cbfa89ff9876.jsonl",
+    "cwd": "/tmp/claude-1002/-home-repo-owner-acct-acme-arch/00cf1268-9969-467f-bef0-9706b21b2336/scratchpad/zrbw/codex-stop-exp",
+    "hook_event_name": "SessionStart",
+    "model": "gpt-6-luna",
+    "permission_mode": "default",
+    "source": "startup"
+  },
+  {
+    "t": "12:10:37",
+    "session_id": "01a15781-01b1-7cf0-86c2-cbfa89ff9876",
+    "turn_id": "01a15781-05ca-7dc1-ae1a-87afd32cfb01",
+    "transcript_path": "/home/execuser/.codex/sessions/2026/10/20/rollout-2026-10-20T12-10-34-01a15781-01b1-7cf0-86c2-cbfa89ff9876.jsonl",
+    "cwd": "/tmp/claude-1002/-home-repo-owner-acct-acme-arch/00cf1268-9969-467f-bef0-9706b21b2336/scratchpad/zrbw/codex-stop-exp",
+    "hook_event_name": "UserPromptSubmit",
+    "model": "gpt-6-luna",
+    "permission_mode": "default",
+    "prompt": "Quote verbatim every line in your context that contains INBOX-CONTEXT. If none, reply NONE."
+  }
+]

@@ -1,0 +1,13 @@
+# generated-by: herdr-bd-workflow monitor.py
+# root: /home/repo_owner_acct/acme-arch/.background-task
+[Unit]
+Description=監控 alert-escalate
+
+[Timer]
+OnActiveSec=1min
+OnUnitActiveSec=1min
+Persistent=true
+Unit=acme-mon-alert-escalate.service
+
+[Install]
+WantedBy=timers.target

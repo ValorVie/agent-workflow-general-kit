@@ -1,0 +1,48 @@
+[
+  {
+    "hook_event_name": "PostToolUse",
+    "session_id": "7d203c0d-cfa8-4bdd-9aa1-307bceb4675e",
+    "tool_name": "CronCreate",
+    "tool_input": {
+      "cron": "12 14 20 10 *",
+      "prompt": "[zrbw-schema-probe] Reply SCHEMA_ONLY",
+      "recurring": false
+    },
+    "tool_response": {
+      "id": "398750f1",
+      "humanSchedule": "12 14 20 10 *",
+      "recurring": false,
+      "durable": false,
+      "nextFireAt": 1792476720000
+    }
+  },
+  {
+    "hook_event_name": "PostToolUse",
+    "session_id": "7d203c0d-cfa8-4bdd-9aa1-307bceb4675e",
+    "tool_name": "CronList",
+    "tool_input": {},
+    "tool_response": {
+      "jobs": [
+        {
+          "id": "398750f1",
+          "cron": "12 14 20 10 *",
+          "humanSchedule": "12 14 20 10 *",
+          "prompt": "[zrbw-schema-probe] Reply SCHEMA_ONLY",
+          "durable": false,
+          "nextFireAt": 1792476720000
+        }
+      ]
+    }
+  },
+  {
+    "hook_event_name": "PostToolUse",
+    "session_id": "7d203c0d-cfa8-4bdd-9aa1-307bceb4675e",
+    "tool_name": "CronDelete",
+    "tool_input": {
+      "id": "398750f1"
+    },
+    "tool_response": {
+      "id": "398750f1"
+    }
+  }
+]

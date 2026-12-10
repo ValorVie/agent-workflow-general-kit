@@ -1,0 +1,8 @@
+[Unit]
+Description=Herdr lead inbox (%i)
+[Service]
+Type=oneshot
+WorkingDirectory=/home/repo_owner_acct/acme-arch
+Environment="PATH=/home/execuser/.local/bin:/usr/local/bin:/usr/bin:/bin"
+Environment="HERDR_SOCKET_PATH=/home/execuser/.config/herdr/herdr.sock"
+ExecStart=/bin/bash /home/repo_owner_acct/acme-arch/.agents/skills/herdr-bd-workflow/scripts/lead-tick.sh --all --kind %i

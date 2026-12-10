@@ -1,0 +1,51 @@
+# 路徑樣式	命令	時間上限秒
+.claude/hooks/memory-index-guard.py	uv run --python 3.14 --no-project --offline python .claude/hooks/test_memory_index_guard.py	120
+.claude/hooks/test_memory_index_guard.py	uv run --python 3.14 --no-project --offline python .claude/hooks/test_memory_index_guard.py	120
+.claude/hooks/advisor-contact-guard.py	uv run --python 3.14 --no-project --offline python .claude/hooks/test_advisor_contact_guard.py	120
+.claude/hooks/test_advisor_contact_guard.py	uv run --python 3.14 --no-project --offline python .claude/hooks/test_advisor_contact_guard.py	120
+.claude/hooks/shared-git-guard.py	uv run --python 3.14 --no-project --offline python .claude/hooks/test_shared_git_guard.py	120
+.claude/hooks/test_shared_git_guard.py	uv run --python 3.14 --no-project --offline python .claude/hooks/test_shared_git_guard.py	120
+.claude/hooks/zh-reply-guard.py	uv run --python 3.14 --no-project --offline python .claude/hooks/zh-reply-guard.py --self-test	120
+.agents/skills/herdr-bd-workflow/scripts/ask-card-guard.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite ask-card-guard	240
+.agents/skills/herdr-bd-workflow/scripts/herdr-watch-guard.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite watch-guard	240
+.agents/skills/herdr-bd-workflow/scripts/herdr-watch-guard.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite background-task	240
+.agents/skills/herdr-bd-workflow/scripts/herdr-watch-guard.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite shell-commands	240
+.agents/skills/herdr-bd-workflow/scripts/background-task.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite watch-guard	240
+.agents/skills/herdr-bd-workflow/scripts/background-task.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite background-task	240
+.agents/skills/herdr-bd-workflow/scripts/background-task.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite shell-commands	240
+.agents/skills/herdr-bd-workflow/scripts/start_guard.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite lanes-start	240
+.agents/skills/herdr-bd-workflow/scripts/dnd.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite dnd-policy	240
+.agents/skills/herdr-bd-workflow/scripts/dnd.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite dnd	240
+.agents/skills/herdr-bd-workflow/scripts/dnd_policy.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite dnd-policy	240
+.agents/skills/herdr-bd-workflow/scripts/dnd_policy.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite dnd	240
+.agents/skills/herdr-bd-workflow/scripts/pane-commit-hook.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite pane-close	240
+.agents/skills/herdr-bd-workflow/scripts/agent-runs.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite hooks	240
+.agents/skills/herdr-bd-workflow/scripts/agent-runs.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite agent-runs	240
+.agents/skills/herdr-bd-workflow/scripts/shell_segments.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite shell-segments	240
+.agents/skills/herdr-bd-workflow/scripts/shell_segments.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite watch-guard	240
+.agents/skills/herdr-bd-workflow/scripts/selftest_env.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite runner	240
+.agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite runner	240
+.agents/skills/herdr-bd-workflow/scripts/tests/ask_card_guard_selftest.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite ask-card-guard	240
+.agents/skills/herdr-bd-workflow/scripts/tests/watch_guard_selftest.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite watch-guard	240
+.agents/skills/herdr-bd-workflow/scripts/tests/background_task_selftest.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite background-task	240
+.agents/skills/herdr-bd-workflow/scripts/tests/shell_commands_selftest.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite shell-commands	240
+.agents/skills/herdr-bd-workflow/scripts/tests/lanes_start_selftest.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite lanes-start	240
+.agents/skills/herdr-bd-workflow/scripts/tests/fixtures/agent_dispatch_prompts.json	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite lanes-start	240
+.agents/skills/herdr-bd-workflow/scripts/tests/dnd_policy_selftest.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite dnd-policy	240
+.agents/skills/herdr-bd-workflow/scripts/tests/dnd_selftest.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite dnd	240
+.agents/skills/herdr-bd-workflow/scripts/tests/pane_close_selftest.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite pane-close	240
+.agents/skills/herdr-bd-workflow/scripts/tests/hook_selftest.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite hooks	240
+.agents/skills/herdr-bd-workflow/scripts/tests/agent_runs_selftest.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite agent-runs	240
+.agents/skills/herdr-bd-workflow/scripts/tests/shell_segments_selftest.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite shell-segments	240
+.agents/skills/herdr-bd-workflow/scripts/tests/runner_selftest.py	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite runner	240
+.agents/skills/herdr-bd-workflow/scripts/tests/known-failure-baselines.json	uv run --python 3.14 --no-project --offline python .agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py --suite runner	240
+tools/git-hooks/staged-group-readable.sh	bash tools/git-hooks/tests/staged-group-readable-selftest.sh	120
+tools/git-hooks/tests/staged-group-readable-selftest.sh	bash tools/git-hooks/tests/staged-group-readable-selftest.sh	120
+tools/git-hooks/agy-rules-tail.py	uv run --python 3.14 --no-project --offline python tools/git-hooks/tests/test_agy_rules_tail.py	120
+tools/git-hooks/tests/test_agy_rules_tail.py	uv run --python 3.14 --no-project --offline python tools/git-hooks/tests/test_agy_rules_tail.py	120
+tools/git-hooks/codex-rules-limit.py	uv run --python 3.14 --no-project --offline python tools/git-hooks/tests/test_codex_rules_limit.py	120
+tools/git-hooks/tests/test_codex_rules_limit.py	uv run --python 3.14 --no-project --offline python tools/git-hooks/tests/test_codex_rules_limit.py	120
+tools/git-hooks/guard-tests.py	uv run --python 3.14 --no-project --offline python tools/git-hooks/tests/test_guard_tests.py	120
+tools/git-hooks/guard-tests.tsv	uv run --python 3.14 --no-project --offline python tools/git-hooks/tests/test_guard_tests.py	120
+tools/git-hooks/tests/test_guard_tests.py	uv run --python 3.14 --no-project --offline python tools/git-hooks/tests/test_guard_tests.py	120
+.beads/hooks/pre-commit	uv run --python 3.14 --no-project --offline python tools/git-hooks/tests/test_guard_tests.py	120

@@ -1,0 +1,10 @@
+# generated-by: herdr-bd-workflow monitor.py
+# root: /home/repo_owner_acct/acme-arch/.background-task
+[Unit]
+Description=監控 alert-escalate
+
+[Service]
+Type=oneshot
+Environment="BACKGROUND_TASK_ROOT=/home/repo_owner_acct/acme-arch/.background-task"
+Environment="PATH=/home/execuser/.local/bin:/usr/local/bin:/usr/bin:/bin"
+ExecStart=/home/execuser/.local/share/uv/python/cpython-3.14-linux-x86_64-gnu/bin/python3.14 /home/repo_owner_acct/acme-arch/.agents/skills/herdr-bd-workflow/scripts/monitor.py run alert-escalate

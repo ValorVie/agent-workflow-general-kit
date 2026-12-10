@@ -1,0 +1,21 @@
+{
+  "discord-confirm": "    raise ValueError(\"勿擾 unit 尚未安裝\")",
+  "mode-notice": "    raise ValueError(\"勿擾 unit 尚未安裝\")",
+  "notify-fixes": "    raise ValueError(\"勿擾 unit 尚未安裝\")",
+  "notify-modes": "    raise ValueError(\"勿擾 unit 尚未安裝\")",
+  "dnd": "    raise ValueError(\"勿擾 unit 尚未安裝\")",
+  "dnd-bot": "    raise ValueError(\"勿擾 unit 尚未安裝\")",
+  "text-reply": "FAIL: test_r1_acked_reply_body_cannot_receipt_another_request (__main__.TextReplies.test_r1_acked_reply_body_cannot_receipt_another_request)",
+  "queue-fixes": "FAIL: test_late_queue_result_preserves_newer_delivery_metadata (__main__.Queue.test_late_queue_result_preserves_newer_delivery_metadata)",
+  "delivery-fixes": "FAIL: test_consume_waits_until_inbox_write_finishes (__main__.Delivery.test_consume_waits_until_inbox_write_finishes)",
+  "claude-wake": "TypeError: 'NoneType' object is not subscriptable",
+  "wake-settings": "TypeError: 'NoneType' object is not subscriptable",
+  "review-regressions": "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/<temporary>/issues.jsonl'",
+  "lifecycle-integration": "FAIL: test_adopt_refuses_active_waiter_and_scope_collision (__main__.Integration.test_adopt_refuses_active_waiter_and_scope_collision)",
+  "status-conf": "FAIL 子目錄 cwd 向上找到預設登記簿",
+  "beads-owner": "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/<temporary>/runs/cccccccc-3333-3333-3333-333333333333.jsonl'",
+  "monitor": "..F.轉發 Discord 失敗：RuntimeError: bot 憑證解密失敗 rc=1",
+  "listen-batch": "FileExistsError: [Errno 17] File exists: '/tmp/<temporary>/sessions/11111111-1111-4111-8111-111111111111'",
+  "patrol": "KeyError: 1",
+  "process-watch": "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/<temporary>/.beads/issues.jsonl'"
+}

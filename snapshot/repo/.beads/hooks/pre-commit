@@ -1,0 +1,63 @@
+#!/usr/bin/env sh
+# --- BEGIN BEADS INTEGRATION v1.3.1 ---
+# This section is managed by beads. Do not remove these markers.
+if command -v bd >/dev/null 2>&1; then
+  export BD_GIT_HOOK=1
+  _bd_timeout=${BEADS_HOOK_TIMEOUT:-300}
+  case "$_bd_timeout" in
+    *[!0-9]*|'') _bd_timeout_invalid=1 ;;
+    *[1-9]*) _bd_timeout_invalid=0 ;;
+    *) _bd_timeout_invalid=1 ;;
+  esac
+  if [ "$_bd_timeout_invalid" -eq 1 ]; then
+    echo >&2 "beads: invalid BEADS_HOOK_TIMEOUT; using 300 seconds"
+    _bd_timeout=300
+  fi
+  _bd_timeout_backend=none
+  _bd_timeout_command=
+  for _bd_timeout_candidate in timeout gtimeout; do
+    if command -v "$_bd_timeout_candidate" >/dev/null 2>&1; then
+      if _bd_timeout_version="$("$_bd_timeout_candidate" --version 2>/dev/null)"; then
+        case "$_bd_timeout_version" in
+          "timeout (GNU coreutils) "*) _bd_timeout_command=$_bd_timeout_candidate; break ;;
+        esac
+      fi
+    fi
+  done
+  if [ -n "$_bd_timeout_command" ]; then
+    _bd_timeout_backend=coreutils
+    if "$_bd_timeout_command" -- "$_bd_timeout" bd hooks run pre-commit "$@"; then
+      _bd_exit=0
+    else
+      _bd_exit=$?
+    fi
+  elif command -v perl >/dev/null 2>&1; then
+    _bd_timeout_backend=perl
+    if perl -e 'alarm shift; exec @ARGV' -- "$_bd_timeout" bd hooks run pre-commit "$@"; then
+      _bd_exit=0
+    else
+      _bd_exit=$?
+    fi
+  else
+    echo >&2 "beads: hook 'pre-commit' running without timeout; install coreutils or perl to enable BEADS_HOOK_TIMEOUT"
+    if bd hooks run pre-commit "$@"; then
+      _bd_exit=0
+    else
+      _bd_exit=$?
+    fi
+  fi
+  if { [ "$_bd_timeout_backend" = coreutils ] && [ "$_bd_exit" -eq 124 ]; } || { [ "$_bd_timeout_backend" = perl ] && [ "$_bd_exit" -eq 142 ]; }; then
+    echo >&2 "beads: hook 'pre-commit' timed out after ${_bd_timeout}s — continuing without beads"
+    _bd_exit=0
+  fi
+  if [ "$_bd_exit" -eq 3 ]; then
+    echo >&2 "beads: database not initialized — skipping hook 'pre-commit'"
+    _bd_exit=0
+  fi
+  if [ "$_bd_exit" -ne 0 ]; then exit "$_bd_exit"; fi
+fi
+# --- END BEADS INTEGRATION v1.3.1 ---
+# AGENTS.md 超過 Codex 讀專案規則檔的上限時，超過的部分 Codex 讀不到也不報錯：超過就擋、到九成提醒（使用者 2026-12-08，acme-arch-djasj）。上一個提交改過這兩個檔也跑一次：合併與 cherry-pick 不跑這個 hook
+if { git diff --cached --name-only --no-renames -- AGENTS.md .codex/config.toml; git diff --name-only --no-renames HEAD^ HEAD -- AGENTS.md .codex/config.toml; } 2>/dev/null | grep -q .; then _codex_rules_output=$(timeout -k 1s 10s uv run --python 3.14 --no-project python "$(dirname "$0")/../../tools/git-hooks/codex-rules-limit.py" --staged 2>&1); _codex_rules_status=$?; if [ "$_codex_rules_status" -eq 42 ]; then printf '%s\n' "$_codex_rules_output" >&2; exit 1; elif [ "$_codex_rules_status" -ne 0 ]; then printf '警告：codex-rules-limit 沒有完成檢查，放行。%s\n' "$(printf '%s\n' "$_codex_rules_output" | tail -n 1)" >&2; elif [ -n "$_codex_rules_output" ]; then printf '%s\n' "$_codex_rules_output" >&2; fi; fi
+# 路徑篩選由正在提交的工作樹之對照表決定，避免兩份清單不一致。
+uv run --python 3.14 --no-project --offline python "$(dirname "$0")/../../tools/git-hooks/guard-tests.py" || exit $?

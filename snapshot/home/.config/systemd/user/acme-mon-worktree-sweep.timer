@@ -1,0 +1,12 @@
+# generated-by: herdr-bd-workflow monitor.py
+# root: /home/repo_owner_acct/acme-arch/.background-task
+[Unit]
+Description=監控 worktree-sweep
+
+[Timer]
+OnCalendar=*-*-* 05:00:00
+Persistent=true
+Unit=acme-mon-worktree-sweep.service
+
+[Install]
+WantedBy=timers.target

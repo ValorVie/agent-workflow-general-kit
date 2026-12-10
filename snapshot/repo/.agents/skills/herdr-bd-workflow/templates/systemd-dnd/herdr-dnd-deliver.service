@@ -1,0 +1,12 @@
+[Unit]
+Description=Herdr deliver decisions to the originating session
+
+[Service]
+Type=oneshot
+WorkingDirectory=@PROJECT_ROOT@
+Environment="PATH=@PATH@"
+Environment="BACKGROUND_TASK_ROOT=@PROJECT_ROOT@/.background-task"
+Environment="HERDR_SOCKET_PATH=@HERDR_SOCKET_PATH@"
+ExecStart=/usr/bin/env uv run --python 3.14 --no-project python @DND_SCRIPT@ deliver
+UMask=0002
+NoNewPrivileges=yes

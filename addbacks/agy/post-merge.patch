@@ -1,0 +1,8 @@
+--- a/.beads/hooks/post-merge
++++ b/.beads/hooks/post-merge
+@@ -57,3 +57,5 @@
+   if [ "$_bd_exit" -ne 0 ]; then exit "$_bd_exit"; fi
+ fi
+ # --- END BEADS INTEGRATION v1.3.1 ---
++# 合併帶進 AGENTS.md 的修改時，提醒重新產生 GEMINI.md（agy 讀的後段）；只提醒、不擋（acme-arch-hgdqt.2）
++timeout -k 1s 10s uv run --python 3.14 --no-project python "$(dirname "$0")/../../tools/git-hooks/agy-rules-tail.py" >&2 || :

@@ -1,0 +1,25 @@
+# 快照裡寫死、換到新機器或新專案要調的值。欄位用 tab 分隔：id、pattern、what、how。
+# pattern 是 Python 的正規式。一行可以命中好幾類，每一類各記一筆。
+# 這份只找得到「字面上看得出來」的值；要改程式邏輯的地方另外寫在 docs/11-adjustments.md。
+repo-path	/home/repo_owner_acct/acme-arch	來源專案在來源機器上的絕對路徑	換成新專案的絕對路徑
+home-path	/home/execuser(?!/sharedfs)	執行帳號的家目錄	換成新機器上執行帳號的家目錄；Mac 是 /Users/<帳號>
+second-account	repo_owner_acct(?!/acme-arch)	第二個 Linux 帳號的名稱，來源機器上兩個帳號共用同一個專案目錄	單帳號的機器整段拿掉；多帳號換成自己的帳號名
+exec-account	(?<![/\w-])execuser(?![\w/-])	執行帳號的名稱，出現在程式的比對、註解與說明	換成新機器的執行帳號
+project-name	(?<![\w/-])acme-arch(?!-[a-z0-9])	來源專案的名稱	換成新專案的名稱
+task-prefix	acme-arch-(?=[a-z0-9<\[])	任務編號的前綴，也就是 Beads 的 issue prefix	換成新專案的前綴；五支程式六個地方的正規式與一處寫死的長度要一起改，見 docs/11-adjustments.md
+control-host	acme-manager|ctl-host-old	來源專案的控制主機名	換成新機器的主機名，或拿掉
+source-hosts	(?<![\w-])app-host-\d+(?![\w-])|acme-api|tools-host	來源專案的正式主機與 ssh 別名	拿掉；新專案有自己的受保護主機時換成自己的
+source-storage	/home/execuser/sharedfs|(?<![A-Za-z])SHAREDFS(?![A-Za-z])	來源專案的共用儲存	拿掉
+timezone	Asia/Taipei|\+08:00|UTC\+8	時區寫死成臺灣時間	換成使用者的時區
+github-org	EXAMPLEORG|acme-ops-token	來源專案的 GitHub 組織與取 token 的工具	換成自己的組織與取得 token 的方式
+unit-prefix	acme-mon-|acme-beads-	排程單位名稱的前綴	可以沿用；要換的話程式與已安裝的單位要一起換
+discord-names	ACME-Ops|#acme-ai|discord-bot-token	Discord 機器人的名稱、頻道名稱、憑證的名稱	換成自己的；憑證名稱在程式與排程單位裡要一致
+pinned-tool-path	cpython-3\.14[.\d]*-linux-[\w-]+|nvm/versions/node/v[\d.]+|linux-x86_64	版本或平台固定的工具路徑	改成不帶版本號的路徑，或安裝時重新產生
+model-names	gpt-6[.\d]*-[a-z]+|claude-(?:opus|sonnet|haiku|fable)-[\d-]+\d|grok-[\d.]+\d	模型名稱	換成新環境可以用的模型；只在 models.conf 改最好
+source-word	(?<![\w/.-])ACME(?![\w-])|acme-(?!arch|mon-|beads-|manager|api|ops-token)[a-z][\w-]*	來源專案的其他字樣，例如技能名、工具名	看上下文：是例子就換成自己的例子，是相依的工具就拿掉或換掉
+source-user-decision	使用者\s?20\d\d-\d\d-\d\d|使用者 \d{1,2}/\d{1,2}|這條是使用者|已提供並批准|已知悉	來源專案的使用者做的決定、給的同意或批准，句子裡帶著日期或「已批准」「已知悉」	規則要不要留由新專案決定；留的話把出處拿掉。是同意或批准的句子整句拿掉，新專案要有的話由新專案的使用者另外給，見 docs/10-project-setup.md
+discord-id	(?<![\d.])1\d{16,19}(?!\d)	Discord 的伺服器、頻道、訊息或 webhook 編號；除了測試用的假值，都是來源專案正在用的	換成自己的；原樣留著時，機器人有權限就會發到來源專案的頻道
+drive-id	(?<![A-Za-z0-9_-])1[A-Za-z0-9_-]{32}(?![A-Za-z0-9_-])	Google 雲端硬碟的資料夾或檔案編號，是來源專案的	換成自己的資料夾
+calendar-id	[a-z0-9]{20,}@group\.calendar\.google\.com	Google 行事曆的編號，是來源專案的	在自己的帳號建行事曆，換成新的編號
+source-domain	(?<![\w-])(?:[\w-]+\.)*acme\.(?!(?:md|py|sh|tsv|json|toml|ya?ml|txt|conf)\b)[a-z]{2,}(?![\w-])	來源專案的網域，用假名寫	換成自己的，或拿掉
+source-ip	(?<![\d.])(?:10\.\d{1,3}|192\.168|172\.(?:1[6-9]|2\d|3[01]))\.\d{1,3}\.\d{1,3}(?![\d.])	來源專案內部網路的位址	換成新環境的主機位址；不裝用到它的那支工具就不用理

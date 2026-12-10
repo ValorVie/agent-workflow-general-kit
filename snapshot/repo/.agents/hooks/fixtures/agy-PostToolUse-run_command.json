@@ -1,0 +1,25 @@
+{
+  "artifactDirectoryPath": "/work/artifacts",
+  "conversationId": "bd7dc7cc-0a45-4503-81a5-ea8bccf2b5ce",
+  "cwd": "/work/repo",
+  "error": "",
+  "hookEventName": "PostToolUse",
+  "lastUserInput": "（測試用的提問）",
+  "modelName": "gemini-4-neon-medium",
+  "result": "Created At: 2026-12-04T10:21:17+08:00\nCompleted At: 2026-12-04T10:21:18+08:00\nCommand exited with code 0.\n\nCommand output:\nprobe-ok\r\n",
+  "rootConversationId": "bd7dc7cc-0a45-4503-81a5-ea8bccf2b5ce",
+  "stepIdx": 4,
+  "toolCall": {
+    "args": {
+      "CommandLine": "echo probe-ok",
+      "WaitMsBeforeAsync": 5000,
+      "toolSummary": "Echo probe-ok"
+    },
+    "id": "call_1987542218934917418",
+    "name": "run_command"
+  },
+  "transcriptPath": "/work/brain/transcript_full.jsonl",
+  "workspacePaths": [
+    "/work/repo"
+  ]
+}

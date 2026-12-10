@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily acme-arch Beads JSONL commit
+
+[Timer]
+OnCalendar=*-*-* 09:00:00
+Persistent=true
+Unit=acme-beads-jsonl-commit.service
+
+[Install]
+WantedBy=timers.target

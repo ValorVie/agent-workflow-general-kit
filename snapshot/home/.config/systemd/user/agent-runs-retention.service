@@ -1,0 +1,7 @@
+[Unit]
+Description=Archive old agent run records
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/repo_owner_acct/acme-arch
+ExecStart=/home/execuser/.local/bin/uv run --offline --python 3.14 --no-project python .agents/skills/herdr-bd-workflow/scripts/agent-runs.py prune --apply

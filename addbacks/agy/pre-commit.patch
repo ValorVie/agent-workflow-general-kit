@@ -1,0 +1,11 @@
+--- a/.beads/hooks/pre-commit
++++ b/.beads/hooks/pre-commit
+@@ -57,6 +57,8 @@
+   if [ "$_bd_exit" -ne 0 ]; then exit "$_bd_exit"; fi
+ fi
+ # --- END BEADS INTEGRATION v1.3.1 ---
++# AGENTS.md 改了，GEMINI.md（agy 讀的後段）要一起重新產生（使用者 2026-12-04，acme-arch-hgdqt.2）
++if git diff --cached --name-only --no-renames -- AGENTS.md GEMINI.md 2>/dev/null | grep -q .; then _agy_rules_output=$(timeout -k 1s 10s uv run --python 3.14 --no-project python "$(dirname "$0")/../../tools/git-hooks/agy-rules-tail.py" --staged 2>&1); _agy_rules_status=$?; if [ "$_agy_rules_status" -eq 42 ]; then printf '%s\n' "$_agy_rules_output" >&2; exit 1; elif [ "$_agy_rules_status" -ne 0 ]; then echo >&2 '警告：agy-rules-tail 無法執行或逾時，放行'; fi; fi
+ # AGENTS.md 超過 Codex 讀專案規則檔的上限時，超過的部分 Codex 讀不到也不報錯：超過就擋、到九成提醒（使用者 2026-12-08，acme-arch-djasj）。上一個提交改過這兩個檔也跑一次：合併與 cherry-pick 不跑這個 hook
+ if { git diff --cached --name-only --no-renames -- AGENTS.md .codex/config.toml; git diff --name-only --no-renames HEAD^ HEAD -- AGENTS.md .codex/config.toml; } 2>/dev/null | grep -q .; then _codex_rules_output=$(timeout -k 1s 10s uv run --python 3.14 --no-project python "$(dirname "$0")/../../tools/git-hooks/codex-rules-limit.py" --staged 2>&1); _codex_rules_status=$?; if [ "$_codex_rules_status" -eq 42 ]; then printf '%s\n' "$_codex_rules_output" >&2; exit 1; elif [ "$_codex_rules_status" -ne 0 ]; then printf '警告：codex-rules-limit 沒有完成檢查，放行。%s\n' "$(printf '%s\n' "$_codex_rules_output" | tail -n 1)" >&2; elif [ -n "$_codex_rules_output" ]; then printf '%s\n' "$_codex_rules_output" >&2; fi; fi
+ # 路徑篩選由正在提交的工作樹之對照表決定，避免兩份清單不一致。

@@ -1,0 +1,11 @@
+onboarding = false
+[ui]
+agent_panel_sort = "spaces"
+
+status_indicators = "symbols"
+[theme]
+name = "terminal"
+auto_switch = false
+
+[ui.toast]
+delivery = "terminal"

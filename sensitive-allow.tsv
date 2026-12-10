@@ -1,0 +1,8 @@
+kind	pattern	why
+discord-id	^snapshot/repo/\.agents/hooks/fixtures/	agy 測試資料裡的長數字是它自己的步驟編號，不是 Discord 的編號
+discord-id	report_blocks_selftest\.py:123456789012345678$	自測寫的假編號
+private-key	report_blocks_selftest\.py:-----BEGIN PRIVATE KEY-----$	自測的假樣本，只有標頭那幾個字，沒有金鑰內容
+discord-id	monitor_selftest\.py:100000000000000001$	收進來時換上的假編號
+discord-id	^NOT-VERBATIM\.tsv:100000000000000001$	清單裡寫的是收進來時換上的假編號
+github-org	^README\.md:EXAMPLEORG$	說明假名本身：告訴讀者組織名稱在這個 repo 寫成什麼
+github-org	^docs/11-adjustments\.md:EXAMPLEORG$	同上

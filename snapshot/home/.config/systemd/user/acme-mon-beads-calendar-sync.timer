@@ -1,0 +1,12 @@
+# generated-by: herdr-bd-workflow monitor.py
+# root: /home/repo_owner_acct/acme-arch/.background-task
+[Unit]
+Description=監控 beads-calendar-sync
+
+[Timer]
+OnCalendar=*:0/2:00
+Persistent=true
+Unit=acme-mon-beads-calendar-sync.service
+
+[Install]
+WantedBy=timers.target

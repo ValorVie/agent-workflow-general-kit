@@ -1,0 +1,8 @@
+[Unit]
+Description=Herdr lead inbox (%i)
+[Service]
+Type=oneshot
+WorkingDirectory=@PROJECT_ROOT@
+Environment="PATH=@PATH@"
+Environment="HERDR_SOCKET_PATH=@HERDR_SOCKET_PATH@"
+ExecStart=/bin/bash @SCRIPT@ --all --kind %i

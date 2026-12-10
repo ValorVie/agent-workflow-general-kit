@@ -1,0 +1,4 @@
+interface:
+  display_name: "ACME Agent Team"
+  short_description: "ACME 專案的 agent-team 安全 adapter"
+  default_prompt: "使用 $acme-agent-team：僅在我已明確要求多代理合作時，先讀模型協作指南與 docs/agents/models.conf，選擇 EXEC／REVIEW／INVESTIGATE／REVIEW_HIGH，再依 ACME 的安全、Beads/Git、單一寫入者與 Lead 最終驗證規則執行。"

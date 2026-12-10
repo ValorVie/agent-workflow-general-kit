@@ -1,0 +1,7 @@
+[Unit]
+Description=Herdr fallback every 30 minutes
+[Timer]
+OnCalendar=*-*-* *:14,44:00
+Unit=herdr-lead-tick@fallback.service
+[Install]
+WantedBy=timers.target

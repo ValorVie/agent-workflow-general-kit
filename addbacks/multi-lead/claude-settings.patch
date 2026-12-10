@@ -1,0 +1,63 @@
+--- a/.claude/settings.json
++++ b/.claude/settings.json
+@@ -84,50 +84,60 @@
+         ]
+       }
+     ],
+     "PreToolUse": [
+       {
+         "matcher": "^(Agent|Task)$",
+         "hooks": [
+           {
+             "type": "command",
+             "command": "uv run --python 3.14 --no-project python \"$CLAUDE_PROJECT_DIR/.agents/skills/herdr-bd-workflow/scripts/start_guard.py\" || :",
+             "timeout": 10
+           }
+         ]
+       },
+       {
+         "matcher": "^Bash$",
+         "hooks": [
+           {
+             "type": "command",
+             "command": "uv run --python 3.14 --no-project python \"$CLAUDE_PROJECT_DIR/.agents/skills/herdr-bd-workflow/scripts/herdr-watch-guard.py\" || :",
+             "timeout": 10
+           }
+         ]
+       },
+       {
++        "matcher": "^SendMessage$",
++        "hooks": [
++          {
++            "type": "command",
++            "command": "uv run --python 3.14 --no-project python \"$CLAUDE_PROJECT_DIR/.claude/hooks/advisor-contact-guard.py\" || :",
++            "timeout": 10
++          }
++        ]
++      },
++      {
+         "matcher": "^(Bash|Grep|Glob)$",
+         "hooks": [
+           {
+             "type": "command",
+             "command": "uv run --python 3.14 --no-project python \"$CLAUDE_PROJECT_DIR/.claude/hooks/shared-git-guard.py\" || :",
+             "timeout": 10
+           }
+         ]
+       },
+       {
+         "matcher": "^(Write|Edit)$",
+         "hooks": [
+           {
+             "type": "command",
+             "command": "uv run --python 3.14 --no-project python \"$CLAUDE_PROJECT_DIR/.claude/hooks/memory-index-guard.py\" || :",
+             "timeout": 10
+           }
+         ]
+       }
+     ],
+     "PostToolUse": [
+       {
+         "matcher": "^Bash$",
+         "hooks": [
+           {

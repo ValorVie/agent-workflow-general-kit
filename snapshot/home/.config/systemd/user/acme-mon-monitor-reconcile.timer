@@ -1,0 +1,12 @@
+# generated-by: herdr-bd-workflow monitor.py
+# root: /home/repo_owner_acct/acme-arch/.background-task
+[Unit]
+Description=監控 monitor-reconcile
+
+[Timer]
+OnCalendar=*-*-* 04:17:00
+Persistent=true
+Unit=acme-mon-monitor-reconcile.service
+
+[Install]
+WantedBy=timers.target

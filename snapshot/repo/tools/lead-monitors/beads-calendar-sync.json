@@ -1,0 +1,26 @@
+{
+  "calendars": {
+    "user": {
+      "title": "要你做的",
+      "id": "<CALENDAR_ID_USER>"
+    },
+    "due": {
+      "title": "到期日",
+      "id": "<CALENDAR_ID_DUE>"
+    },
+    "wait": {
+      "title": "延後與等主控",
+      "id": "<CALENDAR_ID_WAIT>"
+    }
+  },
+  "issues_repo": "/home/repo_owner_acct/acme-arch",
+  "state_dir": "/home/repo_owner_acct/acme-arch/.cache/lead-monitors/beads-calendar-sync",
+  "gws": "/home/execuser/.nvm/versions/node/v26.12.1/bin/gws",
+  "full_reconcile_hours": 6,
+  "today_keep_days": 14,
+  "queue_top": 10,
+  "description_chars": 800,
+  "max_writes_per_run": 800,
+  "run_budget_seconds": 1200,
+  "shrink_guard_ratio": 0.5
+}

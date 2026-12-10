@@ -1,0 +1,11 @@
+# Codex 讀 AGENTS.md 的位元組上限，預設 32,768、超過就安靜截掉；AGENTS.md 已超過所以調高，提交檢查 tools/git-hooks/codex-rules-limit.py 讀這個值（使用者 2026-12-08，docs/records/acme-arch-djasj/）
+project_doc_max_bytes = 65536
+
+[features]
+hooks = true
+multi_agent = true
+
+[agents]
+enabled = true
+max_concurrent_threads_per_session = 15
+max_depth = 1

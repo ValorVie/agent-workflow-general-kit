@@ -1,0 +1,46 @@
+managed_by: ai-dev
+schema_version: '2'
+template:
+  name: project-template
+  url: local://project-template
+  branch: main
+projection:
+  targets:
+  - claude
+  - codex
+  - gemini
+  profile: default
+  allow_local_generation: true
+managed_files:
+- .agent
+- .claude
+- .codex
+- .gemini
+- .github/prompts
+- .github/skills
+- .opencode
+- AGENTS.md
+- CLAUDE.md
+- GEMINI.md
+- INSTRUCTIONS.md
+project_id: acme-arch
+git_exclude:
+  enabled: false
+  version: '1'
+  patterns:
+  - .agent/
+  - .ai-dev-project.yaml
+  - .claude/
+  - .codex/
+  - .gemini/
+  - .github/prompts/
+  - .github/skills/
+  - .opencode/
+  - AGENTS.md
+  - CLAUDE.md
+  - GEMINI.md
+  - INSTRUCTIONS.md
+  keep_tracked:
+  - .editorconfig
+  - .gitattributes
+  - .gitignore

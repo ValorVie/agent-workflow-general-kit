@@ -1,0 +1,9 @@
+[Unit]
+Description=Herdr decision delivery queue
+
+[Path]
+DirectoryNotEmpty=@PROJECT_ROOT@/.background-task/dnd/deliver-queue
+Unit=herdr-dnd-deliver.service
+
+[Install]
+WantedBy=default.target

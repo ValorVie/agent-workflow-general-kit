@@ -1,0 +1,18 @@
+{
+  "artifactDirectoryPath": "/work/artifacts",
+  "continuationActive": false,
+  "conversationId": "bd7dc7cc-0a45-4503-81a5-ea8bccf2b5ce",
+  "cwd": "/work/repo",
+  "error": "",
+  "executionNum": 0,
+  "fullyIdle": true,
+  "hookEventName": "Stop",
+  "lastUserInput": "（測試用的提問）",
+  "modelName": "gemini-4-neon-medium",
+  "rootConversationId": "bd7dc7cc-0a45-4503-81a5-ea8bccf2b5ce",
+  "terminationReason": "NO_TOOL_CALL",
+  "transcriptPath": "/work/brain/transcript_full.jsonl",
+  "workspacePaths": [
+    "/work/repo"
+  ]
+}

@@ -1,0 +1,17 @@
+# 草稿：僅供審查，尚未安裝或啟用。由 execuser 的 systemd user manager 執行。
+[Unit]
+Description=ACME Beads Dolt server
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/repo_owner_acct/acme-arch/.beads
+ExecStart=/usr/bin/env %h/.local/bin/dolt sql-server --host 127.0.0.1 --port 13307 --data-dir /home/repo_owner_acct/acme-arch/.beads/dolt
+UMask=0007
+Environment=DOLT_DISABLE_EVENT_FLUSH=1
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+
+[Install]
+WantedBy=default.target

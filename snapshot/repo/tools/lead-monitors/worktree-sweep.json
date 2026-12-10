@@ -1,0 +1,56 @@
+{
+  "repositories": [
+    {
+      "name": "acme-arch",
+      "path": "/home/repo_owner_acct/acme-arch"
+    },
+    {
+      "name": "acme_base",
+      "path": "/home/execuser/public_html/app_tree_upg"
+    }
+  ],
+  "discovery_root": "/home/execuser/.config/superpowers/worktrees",
+  "issues_repo": "/home/repo_owner_acct/acme-arch",
+  "snapshot_dir": "/home/repo_owner_acct/acme-arch/.cache/lead-monitors/disk-usage-snapshot",
+  "log_root": "/home/repo_owner_acct/acme-arch",
+  "keep": 14,
+  "du_timeout_seconds": 60,
+  "review_alert_threshold": 100,
+  "push_by_repo": {
+    "acme-arch": {
+      "target": "git@github.com:ValorVie/acme-arch.git",
+      "key_env": "ACME_ARCHIVE_KEY",
+      "known_hosts_env": "ACME_ARCHIVE_KNOWN_HOSTS"
+    },
+    "acme_base": {
+      "target": "git@github.com:EXAMPLEORG/app-main-repo.git",
+      "key_env": "ACME_BASE_ARCHIVE_KEY",
+      "known_hosts_env": "ACME_ARCHIVE_KNOWN_HOSTS",
+      "enabled": true
+    }
+  },
+  "auth_by_repo": {
+    "acme-arch": {
+      "mainline": "local:master"
+    },
+    "acme_base": {
+      "type": "acme-ops",
+      "organization": "EXAMPLEORG"
+    },
+    "superpowers/e2e-suite": {
+      "mainline": "local:main"
+    },
+    "superpowers/app_tree_new": {
+      "mainline": "local:master"
+    },
+    "superpowers/sample-test": {
+      "type": "acme-ops",
+      "organization": "EXAMPLEORG"
+    },
+    "superpowers/code-index-tool": {
+      "type": "acme-ops",
+      "organization": "EXAMPLEORG"
+    }
+  },
+  "status_timeout_seconds": 60
+}

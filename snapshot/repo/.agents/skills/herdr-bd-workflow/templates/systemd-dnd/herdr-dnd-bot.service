@@ -1,0 +1,17 @@
+[Unit]
+Description=Herdr decision-only Discord bot
+
+[Service]
+Type=simple
+WorkingDirectory=@PROJECT_ROOT@
+Environment="PATH=@PATH@"
+Environment="BACKGROUND_TASK_ROOT=@PROJECT_ROOT@/.background-task"
+UnsetEnvironment=HTTP_PROXY HTTPS_PROXY ALL_PROXY http_proxy https_proxy all_proxy SSH_AUTH_SOCK GOOGLE_APPLICATION_CREDENTIALS GH_TOKEN GITHUB_TOKEN SHELLOPTS BASHOPTS BASH_ENV ENV
+ExecStart=/bin/bash --noprofile --norc -c 'set +x +a; set -o pipefail; unset dnd_token; dnd_token=$$(/usr/bin/systemd-creds --user decrypt --name=discord-bot-token "@CREDENTIAL@" -) || exit; printf "%%s" "$$dnd_token" | exec /usr/bin/env uv run --python 3.14 --locked --script @BOT_SCRIPT@'
+UMask=0002
+NoNewPrivileges=yes
+Restart=on-failure
+RestartSec=30
+
+[Install]
+WantedBy=default.target

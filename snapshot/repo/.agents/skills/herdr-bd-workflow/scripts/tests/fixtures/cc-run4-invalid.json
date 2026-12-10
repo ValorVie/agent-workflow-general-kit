@@ -1,0 +1,71 @@
+[
+  {
+    "session_id": "e27af2ca-eb0d-4fa7-9d42-bf6cf63390de",
+    "transcript_path": "/home/execuser/.claude/projects/-tmp-claude-1002--home-repo-owner-acct-acme-arch-00cf1268-9969-467f-bef0-9706b21b2336-scratchpad-zrbw-cc-exp/e27af2ca-eb0d-4fa7-9d42-bf6cf63390de.jsonl",
+    "cwd": "/tmp/claude-1002/-home-repo-owner-acct-acme-arch/00cf1268-9969-467f-bef0-9706b21b2336/scratchpad/zrbw/cc-exp",
+    "hook_event_name": "SessionStart",
+    "source": "startup"
+  },
+  {
+    "session_id": "e27af2ca-eb0d-4fa7-9d42-bf6cf63390de",
+    "transcript_path": "/home/execuser/.claude/projects/-tmp-claude-1002--home-repo-owner-acct-acme-arch-00cf1268-9969-467f-bef0-9706b21b2336-scratchpad-zrbw-cc-exp/e27af2ca-eb0d-4fa7-9d42-bf6cf63390de.jsonl",
+    "cwd": "/tmp/claude-1002/-home-repo-owner-acct-acme-arch/00cf1268-9969-467f-bef0-9706b21b2336/scratchpad/zrbw/cc-exp",
+    "prompt_id": "4acf44ba-eb0b-49a0-85e2-f13b384dc7c8",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "hook_event_name": "PreToolUse",
+    "tool_name": "Agent",
+    "tool_input": {
+      "description": "bad type",
+      "prompt": "lens-run: none\nsay hi",
+      "subagent_type": "no-such-agent-xyz"
+    },
+    "tool_use_id": "toolu_01VTbbrRHaQHd6DLYksuEtvE"
+  },
+  {
+    "session_id": "e27af2ca-eb0d-4fa7-9d42-bf6cf63390de",
+    "transcript_path": "/home/execuser/.claude/projects/-tmp-claude-1002--home-repo-owner-acct-acme-arch-00cf1268-9969-467f-bef0-9706b21b2336-scratchpad-zrbw-cc-exp/e27af2ca-eb0d-4fa7-9d42-bf6cf63390de.jsonl",
+    "cwd": "/tmp/claude-1002/-home-repo-owner-acct-acme-arch/00cf1268-9969-467f-bef0-9706b21b2336/scratchpad/zrbw/cc-exp",
+    "prompt_id": "4acf44ba-eb0b-49a0-85e2-f13b384dc7c8",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "hook_event_name": "PostToolUseFailure",
+    "tool_name": "Agent",
+    "tool_input": {
+      "description": "bad type",
+      "prompt": "lens-run: none\nsay hi",
+      "subagent_type": "no-such-agent-xyz"
+    },
+    "tool_use_id": "toolu_01VTbbrRHaQHd6DLYksuEtvE",
+    "error": "Agent type 'no-such-agent-xyz' not found. Available agents: claude, Explore, general-purpose, Plan",
+    "is_interrupt": false,
+    "duration_ms": 4
+  },
+  {
+    "session_id": "e27af2ca-eb0d-4fa7-9d42-bf6cf63390de",
+    "transcript_path": "/home/execuser/.claude/projects/-tmp-claude-1002--home-repo-owner-acct-acme-arch-00cf1268-9969-467f-bef0-9706b21b2336-scratchpad-zrbw-cc-exp/e27af2ca-eb0d-4fa7-9d42-bf6cf63390de.jsonl",
+    "cwd": "/tmp/claude-1002/-home-repo-owner-acct-acme-arch/00cf1268-9969-467f-bef0-9706b21b2336/scratchpad/zrbw/cc-exp",
+    "prompt_id": "4acf44ba-eb0b-49a0-85e2-f13b384dc7c8",
+    "permission_mode": "default",
+    "effort": {
+      "level": "medium"
+    },
+    "hook_event_name": "Stop",
+    "stop_hook_active": false,
+    "last_assistant_message": "Both calls failed, as expected.\n\n1. **Call 1** (`subagent_type: \"no-such-agent-xyz\"`): `Agent type 'no-such-agent-xyz' not found. Available agents: claude, Explore, general-purpose, Plan`\n\n2. **Call 2** (`model: \"opus-0-0-nonexistent\"`): rejected by input validation before the agent started. The error says `model` must be one of `\"sonnet\"`, `\"opus\"`, `\"haiku\"`, or `\"fable\"`.\n\nI'm stopping here as instructed.",
+    "background_tasks": [],
+    "session_crons": []
+  },
+  {
+    "session_id": "e27af2ca-eb0d-4fa7-9d42-bf6cf63390de",
+    "transcript_path": "/home/execuser/.claude/projects/-tmp-claude-1002--home-repo-owner-acct-acme-arch-00cf1268-9969-467f-bef0-9706b21b2336-scratchpad-zrbw-cc-exp/e27af2ca-eb0d-4fa7-9d42-bf6cf63390de.jsonl",
+    "cwd": "/tmp/claude-1002/-home-repo-owner-acct-acme-arch/00cf1268-9969-467f-bef0-9706b21b2336/scratchpad/zrbw/cc-exp",
+    "prompt_id": "4acf44ba-eb0b-49a0-85e2-f13b384dc7c8",
+    "hook_event_name": "SessionEnd",
+    "reason": "other"
+  }
+]

@@ -1,0 +1,9 @@
+[Unit]
+Description=Herdr decision delivery queue
+
+[Path]
+DirectoryNotEmpty=/home/repo_owner_acct/acme-arch/.background-task/dnd/deliver-queue
+Unit=herdr-dnd-deliver.service
+
+[Install]
+WantedBy=default.target

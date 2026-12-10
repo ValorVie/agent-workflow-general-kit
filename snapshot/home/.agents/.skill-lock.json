@@ -1,0 +1,201 @@
+{
+  "dismissed": {
+    "findSkillsPrompt": true
+  },
+  "lastSelectedAgents": [
+    "amp",
+    "antigravity",
+    "antigravity-cli",
+    "cline",
+    "codex",
+    "cursor",
+    "deepagents",
+    "gemini-cli",
+    "github-copilot",
+    "kimi-code-cli",
+    "opencode",
+    "warp",
+    "zed",
+    "claude-code"
+  ],
+  "skills": {
+    "acquire-codebase-knowledge": {
+      "installedAt": "2026-10-14T05:23:56.051Z",
+      "skillFolderHash": "522888a523fbf2c448b4d03cb0bd2b7cf815c380",
+      "skillPath": "skills/acquire-codebase-knowledge/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/github/awesome-copilot.git",
+      "updatedAt": "2026-10-18T14:17:02.264Z"
+    },
+    "claude-api": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "installedAt": "2026-05-01T00:43:54.381Z",
+      "pluginName": "claude-api",
+      "skillFolderHash": "41fcafed54f1ea1cc72340cfc119d0b25e3e2c95",
+      "skillPath": "skills/claude-api/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/anthropics/skills.git",
+      "updatedAt": "2026-12-08T02:49:11.748Z"
+    },
+    "cloud-infrastructure-security": {
+      "installedAt": "2026-08-28T04:59:04.613Z",
+      "pluginName": "ai-dev-skills",
+      "skillFolderHash": "fc81159c1af926279ff7c3e88ff70827fbfac762",
+      "skillPath": "skills/cloud-infrastructure-security/SKILL.md",
+      "source": "ValorVie/ai-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ValorVie/ai-dev-skills.git",
+      "updatedAt": "2026-10-18T14:16:35.632Z"
+    },
+    "code-tour": {
+      "installedAt": "2026-10-14T05:23:56.054Z",
+      "skillFolderHash": "4092b96dd32d93e85ca0384adecb126973717cee",
+      "skillPath": "skills/code-tour/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/github/awesome-copilot.git",
+      "updatedAt": "2026-10-18T14:17:02.266Z"
+    },
+    "custom-skill-creator": {
+      "installedAt": "2026-08-28T04:59:04.619Z",
+      "pluginName": "ai-dev-skills",
+      "skillFolderHash": "ef8ed7eedfc522b150af7f5f614f997d8540c0a9",
+      "skillPath": "skills/custom-skill-creator/SKILL.md",
+      "source": "ValorVie/ai-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ValorVie/ai-dev-skills.git",
+      "updatedAt": "2026-10-18T14:16:35.635Z"
+    },
+    "custom-skills-doc-writer": {
+      "commit": "67b7ab0c26da706edf6e8364791d961fb5caddb8",
+      "installedAt": "2026-08-28T04:59:04.626Z",
+      "pluginName": "ai-dev-skills",
+      "skillFolderHash": "94e25f7410e12fb4b1697d06c33de2a50154603f",
+      "skillPath": "skills/custom-skills-doc-writer/SKILL.md",
+      "source": "ValorVie/ai-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ValorVie/ai-dev-skills.git",
+      "updatedAt": "2026-12-08T02:49:12.709Z"
+    },
+    "custom-skills-git-commit": {
+      "installedAt": "2026-08-28T04:59:04.631Z",
+      "pluginName": "ai-dev-skills",
+      "skillFolderHash": "4c47a0317f267fde703db9fe4a804f51779550c0",
+      "skillPath": "skills/custom-skills-git-commit/SKILL.md",
+      "source": "ValorVie/ai-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ValorVie/ai-dev-skills.git",
+      "updatedAt": "2026-10-18T14:16:35.646Z"
+    },
+    "custom-skills-notify": {
+      "installedAt": "2026-08-28T04:59:04.634Z",
+      "pluginName": "ai-dev-skills",
+      "skillFolderHash": "8face70627fd77994a9bfb26d846f6ecb9d6e5db",
+      "skillPath": "skills/custom-skills-notify/SKILL.md",
+      "source": "ValorVie/ai-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ValorVie/ai-dev-skills.git",
+      "updatedAt": "2026-10-18T14:16:35.648Z"
+    },
+    "custom-skills-plan-analyze": {
+      "installedAt": "2026-08-28T04:59:04.636Z",
+      "pluginName": "ai-dev-skills",
+      "skillFolderHash": "cb3271906a207c17d9144daeaf6da84560cad465",
+      "skillPath": "skills/custom-skills-plan-analyze/SKILL.md",
+      "source": "ValorVie/ai-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ValorVie/ai-dev-skills.git",
+      "updatedAt": "2026-10-18T14:16:35.649Z"
+    },
+    "custom-skills-threads-research": {
+      "installedAt": "2026-08-28T04:59:04.642Z",
+      "pluginName": "ai-dev-skills",
+      "skillFolderHash": "233a03edbed83034586d71ccdbf1a01066393a71",
+      "skillPath": "skills/custom-skills-threads-research/SKILL.md",
+      "source": "ValorVie/ai-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ValorVie/ai-dev-skills.git",
+      "updatedAt": "2026-10-18T14:16:35.650Z"
+    },
+    "docs-sync-audit": {
+      "installedAt": "2026-10-14T05:23:56.056Z",
+      "skillFolderHash": "2484ed00a56b823722616f5ff8a843e0dc9174be",
+      "skillPath": "skills/docs-sync-audit/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/github/awesome-copilot.git",
+      "updatedAt": "2026-10-18T14:17:02.268Z"
+    },
+    "eli5": {
+      "installedAt": "2026-08-28T04:59:04.652Z",
+      "pluginName": "ai-dev-skills",
+      "skillFolderHash": "a027963be92dd74318b6953c8eaad5afdd674d33",
+      "skillPath": "skills/eli5/SKILL.md",
+      "source": "ValorVie/ai-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ValorVie/ai-dev-skills.git",
+      "updatedAt": "2026-10-18T14:16:35.655Z"
+    },
+    "find-skills": {
+      "installedAt": "2026-07-23T02:34:03.409Z",
+      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "updatedAt": "2026-07-23T02:34:03.409Z"
+    },
+    "first-principles": {
+      "installedAt": "2026-08-28T04:59:04.654Z",
+      "pluginName": "ai-dev-skills",
+      "skillFolderHash": "b368614f2667b00e20f11284db09d8553a0fa9c1",
+      "skillPath": "skills/first-principles/SKILL.md",
+      "source": "ValorVie/ai-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ValorVie/ai-dev-skills.git",
+      "updatedAt": "2026-10-18T14:16:35.657Z"
+    },
+    "herdr": {
+      "commit": "fc0f99a5c54e40e60270c4f91c20ebaef03bb924",
+      "installedAt": "2026-08-04T01:39:42.881Z",
+      "skillFolderHash": "2be0d86d481d1bb29c62e11ef37b78d27d01b478",
+      "skillPath": "skills/herdr/SKILL.md",
+      "source": "herdrdev/herdr",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/herdrdev/herdr.git",
+      "updatedAt": "2026-12-08T02:49:12.100Z"
+    },
+    "mcp-server-patterns": {
+      "installedAt": "2026-05-01T00:44:22.098Z",
+      "skillFolderHash": "fc7007dfcae735eb2fe464d13b39c7d9cddd4131",
+      "skillPath": "skills/mcp-server-patterns/SKILL.md",
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "updatedAt": "2026-10-18T14:16:53.434Z"
+    },
+    "simplify": {
+      "installedAt": "2026-08-28T04:59:04.657Z",
+      "pluginName": "ai-dev-skills",
+      "skillFolderHash": "fc662f91c60f384aa5765748b40ff5dedaa5e804",
+      "skillPath": "skills/simplify/SKILL.md",
+      "source": "ValorVie/ai-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ValorVie/ai-dev-skills.git",
+      "updatedAt": "2026-10-18T14:16:35.658Z"
+    },
+    "wiki": {
+      "installedAt": "2026-08-28T04:59:04.660Z",
+      "pluginName": "ai-dev-skills",
+      "skillFolderHash": "726edea42d34bdc12e9cc50e4afb340db2d02f84",
+      "skillPath": "skills/wiki/SKILL.md",
+      "source": "ValorVie/ai-dev-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/ValorVie/ai-dev-skills.git",
+      "updatedAt": "2026-10-18T14:16:35.659Z"
+    }
+  },
+  "version": 3
+}

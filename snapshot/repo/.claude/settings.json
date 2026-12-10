@@ -1,0 +1,224 @@
+{
+  "skillListingBudgetFraction": 0.02,
+  "skillOverrides": {
+    "openspec-sync-specs": "user-invocable-only",
+    "openspec-verify-change": "user-invocable-only",
+    "openspec-ff-change": "user-invocable-only",
+    "openspec-archive-change": "user-invocable-only",
+    "openspec-new-change": "user-invocable-only",
+    "openspec-bulk-archive-change": "user-invocable-only",
+    "openspec-propose": "user-invocable-only",
+    "openspec-continue-change": "user-invocable-only",
+    "openspec-apply-change": "user-invocable-only",
+    "openspec-explore": "user-invocable-only",
+    "openspec-onboard": "user-invocable-only",
+    "acquire-codebase-knowledge": "name-only",
+    "api-and-interface-design": "name-only",
+    "apple-design": "name-only",
+    "archify": "name-only",
+    "browser-testing-with-devtools": "name-only",
+    "code-review-and-quality": "name-only",
+    "code-tour": "name-only",
+    "custom-skills-git-commit": "name-only",
+    "custom-skills-notify": "name-only",
+    "custom-skills-plan-analyze": "name-only",
+    "custom-skills-threads-research": "name-only",
+    "debugging-and-error-recovery": "name-only",
+    "docs-sync-audit": "name-only",
+    "eli5": "name-only",
+    "frontend-ui-engineering": "name-only",
+    "git-workflow-and-versioning": "name-only",
+    "incremental-implementation": "name-only",
+    "mcp-server-patterns": "name-only",
+    "observability-and-instrumentation": "name-only",
+    "openshell-cli": "name-only",
+    "security-and-hardening": "name-only",
+    "shipping-and-launch": "name-only",
+    "terminal-ops": "name-only",
+    "test-driven-development": "name-only",
+    "using-agent-skills": "name-only",
+    "wiki": "name-only"
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bd prime --hook-json"
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run --python 3.14 --no-project python \"$CLAUDE_PROJECT_DIR/.agents/skills/herdr-bd-workflow/scripts/agent-runs.py\" hook --harness claude-code 2>/dev/null || :",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run --python 3.14 --no-project python \"$CLAUDE_PROJECT_DIR/.agents/skills/herdr-bd-workflow/scripts/agent-runs.py\" hook --harness claude-code 2>/dev/null || :",
+            "timeout": 30,
+            "async": true
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run --python 3.14 --no-project python \"$CLAUDE_PROJECT_DIR/.agents/skills/herdr-bd-workflow/scripts/agent-runs.py\" hook --harness claude-code 2>/dev/null || :",
+            "timeout": 30,
+            "async": true
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "^(Agent|Task)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run --python 3.14 --no-project python \"$CLAUDE_PROJECT_DIR/.agents/skills/herdr-bd-workflow/scripts/start_guard.py\" || :",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "^Bash$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run --python 3.14 --no-project python \"$CLAUDE_PROJECT_DIR/.agents/skills/herdr-bd-workflow/scripts/herdr-watch-guard.py\" || :",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "^(Bash|Grep|Glob)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run --python 3.14 --no-project python \"$CLAUDE_PROJECT_DIR/.claude/hooks/shared-git-guard.py\" || :",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "^(Write|Edit)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run --python 3.14 --no-project python \"$CLAUDE_PROJECT_DIR/.claude/hooks/memory-index-guard.py\" || :",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "^Bash$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run --python 3.14 --no-project python \"$CLAUDE_PROJECT_DIR/.agents/skills/herdr-bd-workflow/scripts/pane-commit-hook.py\"",
+            "timeout": 35
+          }
+        ]
+      },
+      {
+        "matcher": "^Bash$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "timeout 3s uv run --python 3.14 --no-project python \"$CLAUDE_PROJECT_DIR/.agents/skills/herdr-bd-workflow/scripts/ask-card-guard.py\" 2>/dev/null || :",
+            "timeout": 4
+          }
+        ]
+      },
+      {
+        "matcher": "^(Agent|Task|TaskStop)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run --python 3.14 --no-project python \"$CLAUDE_PROJECT_DIR/.agents/skills/herdr-bd-workflow/scripts/agent-runs.py\" hook --harness claude-code 2>/dev/null || :",
+            "timeout": 30,
+            "async": true
+          }
+        ]
+      },
+      {
+        "matcher": "^(Agent|Task|Bash|Write|Edit|CronCreate|CronDelete|CronList)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run --python 3.14 --no-project python \"$CLAUDE_PROJECT_DIR/.agents/skills/herdr-bd-workflow/scripts/inbox.py\" claude-hook 2>/dev/null || :",
+            "timeout": 2
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run --python 3.14 --no-project python \"$CLAUDE_PROJECT_DIR/.agents/skills/herdr-bd-workflow/scripts/agent-runs.py\" hook --harness claude-code 2>/dev/null || :",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run --python 3.14 --no-project python \"$CLAUDE_PROJECT_DIR/.agents/skills/herdr-bd-workflow/scripts/agent-runs.py\" hook --harness claude-code 2>/dev/null || :",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "timeout 3s uv run --python 3.14 --no-project python \"$CLAUDE_PROJECT_DIR/.claude/hooks/zh-reply-guard.py\" 2>/dev/null || :",
+            "timeout": 4
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "timeout 3s uv run --python 3.14 --no-project python \"$CLAUDE_PROJECT_DIR/.agents/skills/herdr-bd-workflow/scripts/ask-card-guard.py\" 2>/dev/null || :",
+            "timeout": 4
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run --python 3.14 --no-project python \"$CLAUDE_PROJECT_DIR/.agents/skills/herdr-bd-workflow/scripts/agent-runs.py\" hook --harness claude-code 2>/dev/null || :",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

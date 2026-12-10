@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+
+# 所有 bd 執行收斂到單一 OS 帳號。
+#
+# 原因：Dolt 的 noms/manifest 與 bd 的 *.gate.lock 都以 0600 建立，owner 是當下
+# 執行 bd 的帳號，且 manifest 每次資料庫寫入都會被整個換掉。兩個帳號輪流用時，
+# 後寫的人獨佔 manifest，另一個人下次開資料庫就是 permission denied。setgid 只
+# 傳遞群組不傳遞 mode，default ACL 只能遮蔽不能放寬，所以目錄層級無解。上游也
+# 明說不支援 cross-user shared root（internal/workspacegate/gate.go:205）。
+#
+# 前置條件：非 BD_OWNER 的帳號需要下列 sudo 規則（/etc/sudoers.d/beads-single-owner）
+#   repo_owner_acct ALL=(execuser) NOPASSWD: /home/execuser/.local/bin/bd
+#   Defaults!/home/execuser/.local/bin/bd secure_path="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/execuser/.local/bin"
+# 沒有規則時 sudo 會直接報錯，不會靜默退回舊行為。
+BD_OWNER=execuser
+BD_REAL=/home/execuser/.local/bin/bd
+
+# acme-arch 的 Beads 由 devgroup 群組共用，所以根目錄採 0770 而非單使用者的 0700。
+# 只隱藏這個已知且經審核的群組權限警告；其他模式與 stderr 原樣保留。
+warning='Warning: /home/repo_owner_acct/acme-arch/.beads has permissions 0770 (recommended: 0700). Run: chmod 700 /home/repo_owner_acct/acme-arch/.beads'
+
+if [ "$(id -un)" = "$BD_OWNER" ]; then
+  "$BD_REAL" "$@" 2> >(grep -Fvx -- "$warning" >&2)
+else
+  sudo -n -u "$BD_OWNER" "$BD_REAL" "$@" 2> >(grep -Fvx -- "$warning" >&2)
+fi
+exit $?

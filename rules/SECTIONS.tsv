@@ -1,0 +1,161 @@
+source	level	heading	dest	group	target	note
+.beads/PRIME.md	1	Beads 工作脈絡	通用核心		rules/beads-prime.md	原文保留
+.beads/PRIME.md	2	每輪開工關卡	通用核心		rules/beads-prime.md	原文保留
+.beads/PRIME.md	2	查重	通用核心		rules/beads-prime.md	原文保留
+.beads/PRIME.md	2	Git 權限	通用核心		rules/beads-prime.md	原文保留
+.beads/PRIME.md	2	結束	通用核心		rules/beads-prime.md	原文保留
+docs/agents/engineering-terms.md	1	工程術語表	通用核心		rules/engineering-terms.md	移除來源案例欄與任務引用
+docs/agents/engineering-terms.md	2	用法	通用核心		rules/engineering-terms.md	移除來源案例欄與任務引用
+docs/agents/engineering-terms.md	2	收錄條件	通用核心		rules/engineering-terms.md	移除來源案例欄與任務引用
+docs/agents/engineering-terms.md	2	比較與測試	通用核心		rules/engineering-terms.md	移除來源案例欄與任務引用
+docs/agents/engineering-terms.md	2	併發與撤除	通用核心		rules/engineering-terms.md	移除來源案例欄與任務引用
+docs/agents/engineering-terms.md	2	外部副作用	通用核心		rules/engineering-terms.md	移除來源案例欄與任務引用
+docs/agents/engineering-terms.md	2	規則與授權	通用核心		rules/engineering-terms.md	移除來源案例欄與任務引用
+docs/agents/engineering-terms.md	2	狀態與容量	通用核心		rules/engineering-terms.md	移除來源案例欄與任務引用
+docs/agents/engineering-terms.md	2	不收的詞	通用核心		rules/engineering-terms.md	移除來源案例欄與任務引用
+docs/agents/triage-labels.md	1	acme-arch triage 標籤對照	通用核心		rules/triage-labels.md	專案名稱改中性、規則路徑改通用版
+docs/agents/triage-labels.md	2	要聯絡人的標籤（使用者 2026-10-25）	通用核心		rules/triage-labels.md	專案名稱改中性、規則路徑改通用版
+docs/agents/triage-labels.md	2	要在會議上談的標籤	通用核心		rules/triage-labels.md	專案名稱改中性、規則路徑改通用版
+docs/agents/review-templates/reader-protocol.md	1	讀者審讀規約（AI 寫的系統文件產出工作流；每位裁判各自獨立使用）	通用核心		rules/review-templates/reader-protocol.md	來源試點與系統案例改中性
+docs/agents/review-templates/reader-protocol.md	2	兩種讀者身分，各走一遍	通用核心		rules/review-templates/reader-protocol.md	來源試點與系統案例改中性
+docs/agents/review-templates/reader-protocol.md	2	四問（每份每問給 0／1／2 分，附一句理由與你卡住的段落位置）	通用核心		rules/review-templates/reader-protocol.md	來源試點與系統案例改中性
+docs/agents/review-templates/reader-protocol.md	2	另外三項（每份）	通用核心		rules/review-templates/reader-protocol.md	來源試點與系統案例改中性
+docs/agents/review-templates/reader-protocol.md	2	輸出	通用核心		rules/review-templates/reader-protocol.md	來源試點與系統案例改中性
+CLAUDE.md	1	Language	通用核心		rules/project-rules/1-general.md	任務編號與規則路徑改為中性
+CLAUDE.md	1	Rules	通用核心		rules/project-rules/1-general.md	任務編號與規則路徑改為中性
+CLAUDE.md	2	1. Think Before Coding	通用核心		rules/project-rules/1-general.md	任務編號與規則路徑改為中性
+CLAUDE.md	2	2. Simplicity First	通用核心		rules/project-rules/1-general.md	任務編號與規則路徑改為中性
+CLAUDE.md	2	3. Surgical Changes	通用核心		rules/project-rules/1-general.md	任務編號與規則路徑改為中性
+CLAUDE.md	2	4. Goal-Driven Execution	通用核心		rules/project-rules/1-general.md	任務編號與規則路徑改為中性
+CLAUDE.md	1	AI 工作流路由	通用核心		rules/project-rules/1-general.md	任務編號與規則路徑改為中性
+CLAUDE.md	1	文件寫作與本機 ASD-STE100 檢查	通用核心		rules/project-rules/1-general.md;rules/optional/doc-checker/asd-ste100.md	拆成兩處：前三條通用核心，其餘本機檢查條文為文件檢查器選用；來源批准與機器路徑不沿用
+CLAUDE.md	1	Ponytail, lazy senior dev mode	通用核心		rules/project-rules/1-general.md	任務編號與規則路徑改為中性
+CLAUDE.md	1	先問該不該存在（使用者 2026-10-30）	通用核心		rules/project-rules/1-general.md	任務編號與規則路徑改為中性
+CLAUDE.md	2	Agent skills	通用核心		rules/project-rules/2-workflow.md	來源環境及常設批准移出，通用條文保留
+CLAUDE.md	3	Issue tracker	通用核心		rules/project-rules/2-workflow.md	來源環境及常設批准移出，通用條文保留
+CLAUDE.md	3	Triage labels	通用核心		rules/project-rules/2-workflow.md	來源環境及常設批准移出，通用條文保留
+CLAUDE.md	3	Domain docs	不收			來源專案業務或環境規則
+CLAUDE.md	3	Read-only review rules	通用核心		rules/project-rules/2-workflow.md	來源環境及常設批准移出，通用條文保留
+CLAUDE.md	3	Model collaboration guide	通用核心		rules/project-rules/2-workflow.md	來源環境及常設批准移出，通用條文保留
+CLAUDE.md	3	Lead guide	通用核心		rules/project-rules/2-workflow.md	來源環境及常設批准移出，通用條文保留
+CLAUDE.md	3	Business thinking	不收			來源專案業務或環境規則
+CLAUDE.md	1	最高準則	通用核心		rules/project-rules/2-workflow.md	來源環境及常設批准移出，通用條文保留
+CLAUDE.md	2	acme-arch 工作流覆寫	通用核心		rules/project-rules/2-workflow.md	來源環境及常設批准移出，通用條文保留
+CLAUDE.md	3	工作包授權與停止條件（2026-09-09 使用者確認）	通用核心		rules/project-rules/2-workflow.md	來源環境及常設批准移出，通用條文保留
+CLAUDE.md	3	執行腳本設計與驗證原則	通用核心		rules/project-rules/2-workflow.md	來源環境及常設批准移出，通用條文保留
+CLAUDE.md	2	acme-arch 工作邊界	不收			來源專案業務或環境規則
+CLAUDE.md	2	大量檔案與 log 邊界	不收			來源專案業務或環境規則
+CLAUDE.md	1	Compact instructions	通用核心		rules/project-rules/2-workflow.md	來源環境及常設批准移出，通用條文保留
+CLAUDE.md	2	Beads Issue Tracker	通用核心		rules/project-rules/3-beads-generated.md	OpenViking 是選用
+CLAUDE.md	3	Quick Reference	通用核心		rules/project-rules/3-beads-generated.md	OpenViking 是選用
+CLAUDE.md	3	Rules	通用核心		rules/project-rules/3-beads-generated.md	OpenViking 是選用
+CLAUDE.md	2	Agent Context Profiles	通用核心		rules/project-rules/3-beads-generated.md	OpenViking 是選用
+CLAUDE.md	2	Session Completion	通用核心		rules/project-rules/3-beads-generated.md	OpenViking 是選用
+CLAUDE.md	2	Beads Issue Tracker	通用核心		rules/project-rules/3-beads-generated.md	OpenViking 是選用
+CLAUDE.md	3	Quick Reference	通用核心		rules/project-rules/3-beads-generated.md	OpenViking 是選用
+CLAUDE.md	3	Rules	通用核心		rules/project-rules/3-beads-generated.md	OpenViking 是選用
+docs/agents/script-rules.md	1	執行腳本設計與驗證原則	通用核心		rules/script-rules.md	移除來源主機與事件，標題改中性
+docs/agents/script-rules.md	2	停止條件不要在現場放寬（11/03 ylbu.13）	通用核心		rules/script-rules.md	移除來源主機與事件，標題改中性
+docs/agents/model-observations.md	1	模型派工觀察與回測	通用核心		rules/model-observations-format.md	原文保留，去來源案例
+docs/agents/model-observations.md	2	1. 每次交件記一筆	通用核心		rules/model-observations-format.md	原文保留，去來源案例
+docs/agents/model-observations.md	2	2. 目前觀察到的傾向（暫定）	不收			來源累積的模型觀察
+docs/agents/model-observations.md	3	2.1 gpt-6.1-terra（EXEC，10/27 起）	不收			來源累積的模型觀察
+docs/agents/model-observations.md	3	2.2 gpt-6.1-sol（REVIEW）	不收			來源累積的模型觀察
+docs/agents/model-observations.md	3	2.3 gpt-6-astra（REVIEW_HIGH）	不收			來源累積的模型觀察
+docs/agents/model-observations.md	3	2.4 claude-opus-5-5（INVESTIGATE）	不收			來源累積的模型觀察
+docs/agents/model-observations.md	3	2.5 主控自己	不收			來源累積的模型觀察
+docs/agents/model-observations.md	2	3. 回測	不收			來源累積的模型觀察
+docs/agents/model-observations.md	2	4. 派工紀錄	不收			來源累積的模型觀察
+docs/agents/model-observations.md	2	5. 傾向的變更紀錄	不收			來源累積的模型觀察
+docs/agents/model-observations.md	2	6. 推理強度改 high 後的觀察（2026-11-10 起）	不收			來源累積的模型觀察
+docs/agents/model-observations.md	3	6.1 改了什麼（commit 見 `git log -- docs/agents/models.conf`）	不收			來源累積的模型觀察
+docs/agents/model-observations.md	3	6.2 怎麼比	不收			來源累積的模型觀察
+docs/agents/model-observations.md	3	6.3 什麼時候判斷	不收			來源累積的模型觀察
+docs/agents/model-observations.md	3	6.4 high 時期紀錄	不收			來源累積的模型觀察
+docs/agents/model-observations.md	2	7. 10/26 以前的個別觀察與 Codex 注意事項	不收			來源累積的模型觀察
+docs/agents/model-observations.md	3	7.1 Fable 5.1（主 session）	不收			來源累積的模型觀察
+docs/agents/model-observations.md	3	7.2 Opus 5.5 xhigh（Agent 工具子代理）	不收			來源累積的模型觀察
+docs/agents/model-observations.md	3	7.3 gpt-6-astra xhigh（Codex 審查）	不收			來源累積的模型觀察
+docs/agents/model-observations.md	3	7.4 gpt-6.1-sol（Codex 執行）	不收			來源累積的模型觀察
+docs/agents/model-observations.md	3	7.5 Codex 共同注意事項（harness 層）	通用核心		rules/model-observations-format.md	原文保留，去來源案例
+docs/agents/review-templates/README.md	1	審查範本：派代理做唯讀審查的固定流程	通用核心		rules/review-templates/README.md	去來源稽核工具與範例
+docs/agents/review-templates/README.md	2	檔案	通用核心		rules/review-templates/README.md	去來源稽核工具與範例
+docs/agents/review-templates/README.md	2	流程	通用核心		rules/review-templates/README.md	去來源稽核工具與範例
+docs/agents/review-templates/README.md	2	限制	不收			來源環境的稽核限制
+docs/agents/review-templates/readonly-review-rules.md	1	唯讀審查規則：給審查代理的共同邊界與報告格式	通用核心		rules/review-templates/readonly-review-rules.md	移除來源專案案例及審查尺度連結
+docs/agents/review-templates/readonly-review-rules.md	2	1. 審查尺度	通用核心		rules/review-templates/readonly-review-rules.md	移除來源專案案例及審查尺度連結
+docs/agents/review-templates/readonly-review-rules.md	2	2. 唯讀邊界	不收			來源現場與沙盒限制
+docs/agents/review-templates/readonly-review-rules.md	3	Codex 沙盒補充（2026-10-12 實測，Codex CLI 0.162.1）	不收			來源現場與沙盒限制
+docs/agents/review-templates/readonly-review-rules.md	2	3. 報告格式	通用核心		rules/review-templates/readonly-review-rules.md	移除來源專案案例及審查尺度連結
+docs/agents/review-templates/readonly-review-rules.md	2	4. 主 session 的終審	通用核心		rules/review-templates/readonly-review-rules.md	移除來源專案案例及審查尺度連結
+docs/agents/review-templates/readonly-review-rules.md	2	5. 維護	通用核心		rules/review-templates/readonly-review-rules.md	移除來源專案案例及審查尺度連結
+docs/agents/codex-queue-systemd-monitoring.md	1	用 systemd user timer 定期投遞監控工作到 Codex thread	通用選用	排程與撈漏	rules/optional/scheduling/codex-queue-systemd-monitoring.md	來源任務與機器範例改佔位字
+docs/agents/codex-queue-systemd-monitoring.md	2	適用範圍與非目標	通用選用	排程與撈漏	rules/optional/scheduling/codex-queue-systemd-monitoring.md	來源任務與機器範例改佔位字
+docs/agents/codex-queue-systemd-monitoring.md	2	Claude Code 的 log watcher（日誌監看程序）替代方向	通用選用	排程與撈漏	rules/optional/scheduling/codex-queue-systemd-monitoring.md	來源任務與機器範例改佔位字
+docs/agents/codex-queue-systemd-monitoring.md	2	執行身分與影響	通用選用	排程與撈漏	rules/optional/scheduling/codex-queue-systemd-monitoring.md	來源任務與機器範例改佔位字
+docs/agents/codex-queue-systemd-monitoring.md	2	建立前檢查	通用選用	排程與撈漏	rules/optional/scheduling/codex-queue-systemd-monitoring.md	來源任務與機器範例改佔位字
+docs/agents/codex-queue-systemd-monitoring.md	2	準備固定訊息	通用選用	排程與撈漏	rules/optional/scheduling/codex-queue-systemd-monitoring.md	來源任務與機器範例改佔位字
+docs/agents/codex-queue-systemd-monitoring.md	2	建立 transient timer	通用選用	排程與撈漏	rules/optional/scheduling/codex-queue-systemd-monitoring.md	來源任務與機器範例改佔位字
+docs/agents/codex-queue-systemd-monitoring.md	2	驗證 timer 與實際投遞	通用選用	排程與撈漏	rules/optional/scheduling/codex-queue-systemd-monitoring.md	來源任務與機器範例改佔位字
+docs/agents/codex-queue-systemd-monitoring.md	2	停止與回復	通用選用	排程與撈漏	rules/optional/scheduling/codex-queue-systemd-monitoring.md	來源任務與機器範例改佔位字
+docs/agents/codex-queue-systemd-monitoring.md	2	transient 限制與永久排程	通用選用	排程與撈漏	rules/optional/scheduling/codex-queue-systemd-monitoring.md	來源任務與機器範例改佔位字
+docs/agents/codex-queue-systemd-monitoring.md	2	常見失敗	通用選用	排程與撈漏	rules/optional/scheduling/codex-queue-systemd-monitoring.md	來源任務與機器範例改佔位字
+docs/agents/codex-queue-systemd-monitoring.md	2	相關文件	通用選用	排程與撈漏	rules/optional/scheduling/codex-queue-systemd-monitoring.md	來源任務與機器範例改佔位字
+docs/agents/lead-guide.md	1	主控守則：怎麼當好主控	通用核心		rules/lead-guide/1-role-and-handover.md	frontmatter 的 title 與 author 拿掉來源專案名稱；一級標題本身沒有來源專案名稱，照原文；引言表的連結改通用版檔名，model-collaboration-guide 對到通用版兩個檔
+docs/agents/lead-guide.md	2	適用範圍與規則強度	通用核心		rules/lead-guide/1-role-and-handover.md	「在<來源專案名>擔任主控」改「在這個專案擔任主控」；其餘原文
+docs/agents/lead-guide.md	2	1. 主控的角色	通用核心		rules/lead-guide/1-role-and-handover.md	第 5 條拿掉來源專案的例子與起因的日期和任務編號；勿擾那段講 Discord，照留，要不要移到選用組 discord 列在報告的等決定
+docs/agents/lead-guide.md	2	2. 上任、接手或對話被壓縮之後	通用核心		rules/lead-guide/1-role-and-handover.md;ACME/rules/lead-guide-acme.md	第 1 步拿掉「（見 `CLAUDE.md` 最高準則）」，原行放 ACME 層；第 4 步連結改通用版第 6 節的檔；第 5 步 beads-lens 路徑改佔位字；第 3 步檢查 timer 屬排程選用組，照留並列等決定
+docs/agents/lead-guide.md	2	3. 回報、結案、交件前的自我檢查	通用核心		rules/lead-guide/2-self-checks.md	節頭兩段照原文
+docs/agents/lead-guide.md	3	3.1 有沒有事情停著沒推	通用核心		rules/lead-guide/2-self-checks.md	拿掉來源環境的資料庫備份時段；16:00 那一條的工具路徑改佔位字，任務編號改成「在決策卡選 b」
+docs/agents/lead-guide.md	3	3.2 有沒有以為做完、其實沒做完	通用核心		rules/lead-guide/2-self-checks.md;ACME/rules/lead-guide-acme.md	四級小節「PR 止損」「急件」「合併前清單」整段照原文移到 ACME/rules/lead-guide-acme.md；「合併前清單」第 11 項之後講 gh:pr 閘門的四行留在通用版 3.2 末尾（列等決定）。另有五條移到 ACME 層：「開了 PR 不等於交件完成」底下講來源專案工具與手冊的四條子條（上層句兩邊都有），以及「等營運回覆前讀回來源程式 repo 的主線」那一條。改共用變數那一條在通用版換掉來源的檔案類型、語言、工具與事件，原行另放 ACME 層。其餘拿掉來源的頁面、合作方、客戶與編號，以及指向 PR 止損的那一句
+docs/agents/lead-guide.md	3	3.3 有沒有答應了卻沒做到	通用核心		rules/lead-guide/2-self-checks.md	比對副本那一條拿掉來源的固定版本，路徑改佔位字；其餘原文
+docs/agents/lead-guide.md	2	4. 跟使用者互動	通用核心		rules/lead-guide/3-working-with-others.md;ACME/rules/lead-guide-acme-2.md	「已批准的例外查詢與 root 授權自己跑」「問營運、客服、廠商前的六個來源」兩條照原文移到 ACME 層；命令卡那條拿掉任務編號與「登入那一段照 INDEX…表抄」；歸因三行那條拿掉「起因同合併前清單第 7 項」
+docs/agents/lead-guide.md	2	5. 跟代理互動	通用核心		rules/lead-guide/3-working-with-others.md;ACME/rules/lead-guide-acme-2.md	講來源測試店與測試機器的兩條照原文移到 ACME 層；直接寫主線的表第一列拿掉來源的設定 repo 路徑與程式 repo；核對簡報與貼原話兩條拿掉起因的任務與 PR 編號，使用者原話拿掉、只留日期；表後一段拿掉任務編號
+docs/agents/lead-guide.md	2	6. 跟其他主控互動	通用選用	多個主控	rules/optional/multi-lead/lead-guide-6.md;ACME/rules/lead-guide-acme-2.md	角色表只留主控與顧問，主控列改成不指來源專案；ACME 另外三個角色的列、定下五個角色的那一句、前四列出處移到 ACME 層，主控原列也放 ACME 層；名稱表留形狀、名稱改佔位字，ACME 三列移到 ACME 層並改佔位字；名稱表那段列舉 ACME 角色與來源 repo 名的那一行移到 ACME 層；顧問那條拿掉來源的角色名稱與一句說明、名稱與 hook 那條拿掉來源的角色名稱，兩條原行放 ACME 層；拿掉來源的兩個例子；轉交對象改成「顧問」；「2026-12-04」後面的任務編號拿掉；其餘使用者原話拿掉、只留日期
+docs/agents/lead-guide.md	2	7. 主控自己的極限	通用核心		rules/lead-guide/3-working-with-others.md	任務編號前綴改佔位字；其餘原文
+docs/agents/lead-guide.md	2	8. 被糾正時	通用核心		rules/lead-guide/3-working-with-others.md	拿掉任務編號，使用者與日期照留
+docs/agents/lead-guide.md	2	檢查方式與維護	通用核心		rules/lead-guide/3-working-with-others.md	拿掉來源機器帳號的安裝事實，與「之後整份會搬進工作流 repo」那一句（含任務編號）
+docs/agents/issue-tracker.md	1	acme-arch 任務追蹤適配	通用核心		rules/issue-tracker.md	標題改成「任務追蹤適配」，原標題「acme-arch 任務追蹤適配」；檔頭加 HTML 註解
+docs/agents/issue-tracker.md	2	唯一任務系統	通用核心		rules/issue-tracker.md	第一句的「acme-arch」改成「本專案」
+docs/agents/issue-tracker.md	2	開工前由 Agent 準備任務契約	通用核心		rules/issue-tracker.md	第 3 步拿掉起因事件與任務編號（2026-12-05 縮小工作樹）
+docs/agents/issue-tracker.md	3	任務契約（七項）	通用核心		rules/issue-tracker.md	原文
+docs/agents/issue-tracker.md	3	`description` 寫現況全貌，留言只記歷程（使用者 2026-10-28）	通用核心		rules/issue-tracker.md	原文
+docs/agents/issue-tracker.md	3	`agent-ready` 的加入、移除與重新確認	通用核心		rules/issue-tracker.md	子任務繼承標籤那一條拿掉 2026-10-17 的任務編號例子
+docs/agents/issue-tracker.md	3	等人的任務：`waiting-lead` 與 `ready-for-human`（2026-10-17）	通用核心		rules/issue-tracker.md	兜底狀態腳本那一段拿掉 2026-10-18 的匯出延遲事例；具體期限的例子拿掉來源的日期與事件。兜底、每日清單的句子留在核心，見報告「等決定的事」
+docs/agents/issue-tracker.md	2	查重與分類	通用核心		rules/issue-tracker.md;ACME/rules/issue-tracker-acme.md	標題分類表留 7 列通用分類；來源專案各工作線的 6 列與 [ai] 的原句移到 ACME 層；[ai] 拿掉來源的工具名
+docs/agents/issue-tracker.md	2	操作映射	通用核心		rules/issue-tracker.md	標題留在核心；底下的「勿擾中的批准紀錄」移到選用組 Discord 通知
+docs/agents/issue-tracker.md	3	勿擾中的批准紀錄	通用選用	Discord 通知	rules/optional/discord/issue-tracker-dnd-approvals.md	原文整節；設計稿的引用改成指技能的 references/dnd.md
+docs/agents/issue-tracker.md	3	建立任務時必填：專案、節點與來由	通用核心		rules/issue-tracker.md;ACME/rules/issue-tracker-acme.md	規則留著；例子、目前專案名稱、升級專案的節點名稱換成 <…> 佔位字，原句移到 ACME 層
+docs/agents/issue-tracker.md	3	截止與延後時間	通用核心		rules/issue-tracker.md	使用者決定後的任務編號拿掉；這一節沒有行事曆同步的句子，所以沒有建 calendar-sync 的檔
+docs/agents/issue-tracker.md	3	三個分類與順序	通用核心		rules/issue-tracker.md;ACME/rules/issue-tracker-acme.md	嚴重度與緊急度表拿掉來源業務的例子，換成 <…> 或刪掉；拿掉一句來源工具的後續計畫。原句移到 ACME 層
+docs/agents/issue-tracker.md	3	指令對照	通用核心		rules/issue-tracker.md	原文
+docs/agents/issue-tracker.md	2	Matt skills 對應	通用核心		rules/issue-tracker.md	原文
+docs/agents/issue-tracker.md	2	本機群組共用權限	通用選用	多帳號共用	rules/optional/shared-accounts/issue-tracker-accounts.md	專案目錄、兩個帳號、群組換成 <專案>、<帳號一>、<帳號二>、<群組>
+docs/agents/issue-tracker.md	2	單一執行帳號	通用選用	多帳號共用	rules/optional/shared-accounts/issue-tracker-accounts.md	BD_OWNER 的目前值與家目錄路徑換成 <帳號一>
+docs/agents/model-collaboration-guide.md	1	模型協作指南：派工角色、審查與交接	通用核心		rules/model-collaboration/1-roles-tiers-models.md	檔頭加 HTML 註解；說明段拿掉來源的共用儲存與另一套代理實例那一句
+docs/agents/model-collaboration-guide.md	2	1. 現行派工角色（使用者 2026-10-18 決定）	通用核心		rules/model-collaboration/1-roles-tiers-models.md	1.5 移到選用組 agy；其餘照收
+docs/agents/model-collaboration-guide.md	3	1.1 模型只在一處設定	通用核心		rules/model-collaboration/1-roles-tiers-models.md	原文；models.conf 與讀取工具的路徑照留
+docs/agents/model-collaboration-guide.md	3	1.2 分級：決定形式與審查（使用者 2026-11-26 採用 acme-arch-5ticf）	通用核心		rules/model-collaboration/1-roles-tiers-models.md	標題拿掉決策卡編號，改成「1.2 分級：決定形式與審查（使用者 2026-11-26 採用）」；輕級例子拿掉來源環境的字；審查規則與主控守則的路徑改成通用版檔名
+docs/agents/model-collaboration-guide.md	3	1.4 資安內容被擋時照順序換人（使用者 2026-10-21、2026-11-24）	通用核心		rules/model-collaboration/1-roles-tiers-models.md	權限句拿掉共用儲存，換人後操作方式那一句拿掉決策卡編號，使用者決定後面括號裡的理由拿掉；換人順序照留，敏感度排序拿掉兩個模型名
+docs/agents/model-collaboration-guide.md	3	1.5 agy 的角色、聯絡與記憶（使用者 2026-12-04，acme-arch-abtex）	通用選用	agy	rules/optional/agy/model-collaboration-agy.md	標題拿掉決策卡編號，改成「1.5 agy 的角色、聯絡與記憶（使用者 2026-12-04）」；內文原文
+docs/agents/model-collaboration-guide.md	2	2. 各模型的觀察特性	通用核心		rules/model-collaboration/1-roles-tiers-models.md	指到模型觀察的路徑改成 rules/model-observations-format.md；拿掉樣本數那一句（來源的累積觀察）
+docs/agents/model-collaboration-guide.md	3	2.0 先看公司，再看強弱（使用者 2026-10-15 定）	通用核心		rules/model-collaboration/1-roles-tiers-models.md	規則與表照留；2026-10-15 佐證的引言與前三條不收（全是來源專案的事件）；「反例」拿掉事件、留規則；2026-10-16 成本觀察照留
+docs/agents/model-collaboration-guide.md	3	2.1～2.5 個別觀察	通用核心		rules/model-collaboration/1-roles-tiers-models.md	個別觀察不收；指標改成只指 Codex 共同注意事項，rules/model-observations-format.md 7.5
+docs/agents/model-collaboration-guide.md	2	3. 溝通模式	通用核心		rules/model-collaboration/2-briefs-review-evidence.md	檔頭加 HTML 註解
+docs/agents/model-collaboration-guide.md	3	3.1 簡報寫成檔案，提示詞只指向檔案	通用核心		rules/model-collaboration/2-briefs-review-evidence.md;ACME/rules/model-collaboration-acme.md	10,922 bytes 逐條照留，除了：拿掉來源專案的兩個指標、必答題編號、起因事件與任務編號；第 4 項例子換成不指名的說法；講來源專案工具與業務的 5 條移到 ACME 層；限流條的服務名換成不指名的說法；來源業務用語改成通用說法；規則路徑改成通用版檔名
+docs/agents/model-collaboration-guide.md	3	3.2 它卡住時	通用核心		rules/model-collaboration/2-briefs-review-evidence.md	來源業務用語改成通用說法；等人那一條拿掉任務編號，issue-tracker 路徑改成通用版檔名
+docs/agents/model-collaboration-guide.md	3	3.3 審查與終審	通用核心		rules/model-collaboration/2-briefs-review-evidence.md	第一條底下第 3 點「兜底」（systemd timer 與單次叫醒）屬於選用組排程與撈漏，留在原處、開頭加〔選用：排程與撈漏〕；review-templates 路徑改成通用版檔名
+docs/agents/model-collaboration-guide.md	2	4. 任務分派對照	通用核心		rules/model-collaboration/2-briefs-review-evidence.md	AI 文件裁判那一列拿掉來源專案的技能名稱
+docs/agents/model-collaboration-guide.md	2	5. 證據紀錄	通用核心		rules/model-collaboration/2-briefs-review-evidence.md	原文
+docs/agents/model-collaboration-guide.md	2	6. 維護	通用核心		rules/model-collaboration/2-briefs-review-evidence.md	模型觀察、審查流程、任務契約的路徑改成通用版檔名；「第 4 節」改「第 1 節」（記法檔只有第 1 節）
+docs/agents/agent-lifecycle.md	1	代理登記與監控排程	通用核心		rules/agent-lifecycle/1-registry-and-inbox.md	frontmatter 拿掉 status；說明段拿掉來源機器的安裝現況；Codex queue 指南路徑改成通用版檔名；HTML 註解放在 frontmatter 之後
+docs/agents/agent-lifecycle.md	2	登記與對應任務	通用核心		rules/agent-lifecycle/1-registry-and-inbox.md	例子的任務編號前綴換成 <前綴>
+docs/agents/agent-lifecycle.md	2	登記簿與查詢介面	通用核心		rules/agent-lifecycle/1-registry-and-inbox.md	例子的任務編號前綴換成 <前綴>
+docs/agents/agent-lifecycle.md	3	封存與找回	通用核心		rules/agent-lifecycle/1-registry-and-inbox.md;rules/optional/scheduling/agent-lifecycle-wake.md	主機、帳號、專案名稱換成佔位字；第二段（每日封存排程）照條拆到選用組排程與撈漏，在那一份重複這個標題
+docs/agents/agent-lifecycle.md	2	開啟監控與提醒範圍	通用核心		rules/agent-lifecycle/1-registry-and-inbox.md	scope.conf 例子的任務編號前綴換成 <前綴>
+docs/agents/agent-lifecycle.md	2	inbox 如何送達與完成	通用核心		rules/agent-lifecycle/1-registry-and-inbox.md	原文
+docs/agents/agent-lifecycle.md	2	Claude 單次叫醒（S9 修訂）	通用選用	排程與撈漏	rules/optional/scheduling/agent-lifecycle-wake.md	原文
+docs/agents/agent-lifecycle.md	2	執行帳號與共用路徑	通用選用	排程與撈漏	rules/optional/scheduling/agent-lifecycle-wake.md	控制主機、兩個帳號、群組換成佔位字
+docs/agents/agent-lifecycle.md	2	合併後安裝與回復	通用選用	排程與撈漏	rules/optional/scheduling/agent-lifecycle-wake.md	拿掉來源機器的安裝現況與 uid；帳號換成佔位字；「acme-arch」改「專案」
+docs/agents/agent-lifecycle.md	2	timer 失效時的備援	通用選用	排程與撈漏	rules/optional/scheduling/agent-lifecycle-wake.md	原文
+docs/agents/agent-lifecycle.md	2	驗證與界線	通用選用	排程與撈漏	rules/optional/scheduling/agent-lifecycle-wake.md	「acme-arch」改「專案」

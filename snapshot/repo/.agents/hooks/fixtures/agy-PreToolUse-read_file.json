@@ -1,0 +1,21 @@
+{
+  "artifactDirectoryPath": "/work/artifacts",
+  "conversationId": "bd7dc7cc-0a45-4503-81a5-ea8bccf2b5ce",
+  "cwd": "/work/repo",
+  "hookEventName": "PreToolUse",
+  "lastUserInput": "（測試用的提問）",
+  "modelName": "gemini-4-neon-medium",
+  "rootConversationId": "bd7dc7cc-0a45-4503-81a5-ea8bccf2b5ce",
+  "stepIdx": 6,
+  "toolCall": {
+    "args": {
+      "Path": "/work/repo/sample.txt"
+    },
+    "id": "call_12872859960618172915",
+    "name": "read_file"
+  },
+  "transcriptPath": "/work/brain/transcript_full.jsonl",
+  "workspacePaths": [
+    "/work/repo"
+  ]
+}

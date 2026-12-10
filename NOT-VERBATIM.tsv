@@ -1,0 +1,22 @@
+path	kind	change	why
+.agents/skills/herdr-bd-workflow/scripts/tests/fixtures/cc-v2-compact.json	敏感值	個人信箱換成 redacted@example.invalid	測試資料裡有個人信箱
+.agents/skills/herdr-bd-workflow/scripts/tests/monitor_selftest.py	敏感值	17 到 20 位數的 Discord 頻道編號換成 100000000000000001	自測寫死了來源正在用的頻道編號
+.agents/skills/herdr-bd-workflow/scripts/tests/selftest-all.py	接點	SUITES 拿掉 ticket-issues 與 operator-login 兩個鍵；KNOWN_FAILURES 拿掉 operator-login；MUTANTS 拿掉第一個元素是 ticket-issues 的列	這兩組測的程式在 ACME 層
+.agents/skills/acme-agent-team/SKILL.md	接點	拿掉「ACME 安全與批准邊界」與「ACME 交接增量」兩節	兩節講的是 ACME 的資料庫、正式環境與共用儲存
+.beads/hooks/pre-commit	接點	尾端拿掉三段：呼叫 staged-group-readable.sh 的註解與兩行、呼叫 operator-login-check.py 的那一行、呼叫 agy-rules-tail.py 的註解與那一行	operator-login-check.py 在 ACME 層；另外兩段分別屬於選用組「多帳號共用」與「agy」，啟用時再加回
+.claude/settings.json	設定	hooks 裡拿掉命令含 merge-deploy-guard.py、merge-deploy-records.py、sharedfs-enum-guard.py、advisor-contact-guard.py 的項目；拿掉 extraKnownMarketplaces、enabledPlugins、claudeMdExcludes 三個鍵	前三支是 ACME 層的 hook；advisor-contact-guard.py 屬於選用組「多個主控」，啟用那一組時再加回；三個鍵是來源專案自己的外掛與排除路徑
+.codex/config.toml	設定	拿掉兩個來源專案自己的 MCP 設定段，含它們的 env 子表	兩個都是來源專案自己用的 MCP，工作流用不到
+docs/records/acme-arch-zjoxa.2/design-calendar-sync-r1.md	敏感值	「使用者的決定」一節的引文（含個人信箱）換成一句轉述	設計稿的引文寫了行事曆分享對象的信箱；真的信箱不放進替換表，所以這一步要手動先做
+tools/git-hooks/guard-tests.tsv	接點	拿掉指到 sharedfs-enum-guard、merge-deploy、operator-login 的列	這幾列的守門程式與測試在 ACME 層
+tools/lead-monitors/beads-calendar-sync.json	敏感值	calendars 底下三個 id 依序換成 <CALENDAR_ID_USER>、<CALENDAR_ID_DUE>、<CALENDAR_ID_WAIT>	來源正在用的行事曆編號
+.agents/skills/herdr-bd-workflow/scripts/tests/known-failure-baselines.json	接點	拿掉 operator-login 這個鍵	這一組自測在 ACME 層，通用版的 selftest-all.py 已經沒有它
+.beads/hooks/post-merge	接點	尾端拿掉呼叫 agy-rules-tail.py 的註解與那一行	屬於選用組「agy」，啟用時再加回；不拿掉的話沒有 GEMINI.md 的專案每次合併都會收到提醒
+.claude/hooks/advisor-contact-guard.py	接點	RULE_PREFIX 與找不到規則時的提示，從來源的規則開頭改成通用版那一條的開頭「顧問只在三種情境…」	通用版的規則那一條開頭不同；不改的話守門擋下時帶不出規則原文
+.claude/hooks/test_advisor_contact_guard.py	接點	開頭找規則的那一串改成「- 顧問只在三種情境主動找」	不改的話自測找不到那一行就失敗，改到守門程式的提交會被 pre-commit 擋下（docs-opt 子代理 2026-12-10 在暫存複本實測）
+.background-task/fallback.conf	接點	拿掉 FALLBACK_TICKET_ISSUES=1 與它上面的註解	它打開的 ticket_issues.py 在 ACME 層；照抄的話定時檢查每一輪會多一行查詢失敗的警告（讀程式得到，沒有實跑）
+tools/git-hooks/tests/test_guard_tests.py	接點	測試樣本從合併與部署的那一列換成 codex-rules-limit 的那一列，共兩處字串	原本的樣本靠 ACME 層才有的對照列；只裝通用版時這支測試不過，改到提交前檢查的四個檔會被它擋下
+.agents/skills/herdr-bd-workflow/templates/dnd.toml	設定	正式主機、受保護的路徑、唯讀包裝命令、可以推的 PR 與兩種例外改成佔位字或空的，格式寫在註解	來源的值是它的主機清單與部署例外，通用版不列；來源專案那一層有換回原樣的 patch
+.agents/skills/herdr-bd-workflow/references/settings.md	設定	上面那幾個設定鍵的「範本預設值」欄跟著範本改	來源的值是它的主機清單與部署例外，通用版不列；來源專案那一層有換回原樣的 patch
+.agents/skills/herdr-bd-workflow/references/dnd.md	設定	講 X1、X2 例外的那一段改成不指名的說法	來源的值是它的主機清單與部署例外，通用版不列；來源專案那一層有換回原樣的 patch
+.agents/skills/herdr-bd-workflow/scripts/tests/dnd_policy_selftest.py	設定	樣本的主機、部署腳本、暫存目錄與分支樣式換成例子；讀範本的那一段改成用測試自己的設定，只確認範本的例外、可以推的 PR 與唯讀包裝命令都是空的	範本清空之後，原本靠範本內容的斷言要有自己的資料；來源專案那一層有換回原樣的 patch
+skills-lock.json	敏感值	拿掉一個第三方技能的條目	和工作流無關，屬於來源使用者個人；只換名稱的話，仍可從作者與提交編號查回

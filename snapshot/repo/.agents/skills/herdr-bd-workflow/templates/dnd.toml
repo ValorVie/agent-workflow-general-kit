@@ -1,0 +1,54 @@
+# 複製到 .background-task/dnd.toml；改規則需使用者確認，個人 ID 由使用者填入。
+[discord]
+user_id = ""
+guild_id = ""
+channel_id = ""
+token_credential = "~/.config/herdr-dnd/discord-bot-token.cred"
+mention_levels = ["red", "yellow"]
+[routing]
+mode = "single"
+posters = []
+direct_push = [{ name = "codex-aux", herdr_tab = "codex-aux*" }]
+[timeouts]
+yellow_minutes = 240
+red_minutes = 60
+on_expire = "reject"
+[summary]
+time = "09:00"
+missed_after_minutes = 15
+include_titles = false
+[limits]
+max_messages_per_hour = 20
+dedupe_hours = 6
+max_field_chars = 600
+[policy]
+# local_host 可填字串，或清單（例如 ["acme-manager", "ctl-host-old"]，改名過渡期用）
+local_host = "ctl-host-old"
+local_accounts = ["execuser", "repo_owner_acct"]
+# prod_hosts、protected_paths 是佔位的例子：換成自己的正式主機與要保護的路徑。
+prod_hosts = ["prod-a", "prod-b"]
+protected_paths = ["**/secret-store/**", "**/.env", "**/*.cred"]
+governance_paths = ["CLAUDE.md", "AGENTS.md", "docs/agents/**", ".claude/**", ".codex/**", ".beads/**", ".background-task/dnd/**", ".background-task/dnd.toml"]
+scratch_roots = [".cache/", "/tmp/claude-*"]
+worktree_roots = ["/home/repo_owner_acct/acme-arch"]
+# 完整 argv，僅填經確認的測試入口、OpenObserve 查詢與 sudo 唯讀 wrapper；不接受字首比對。
+selftests = []
+openobserve_queries = []
+readonly_wrappers = []
+[allowlist]
+enabled = ["A1", "A1b", "A2", "A3", "A4", "A5", "A6", "W"]
+pr_allow = []
+[exceptions]
+commands = []
+# X2：遠端帳號的完整 argv 例外。只接受列出的完整 argv，任何追加參數均不放行；預設不列任何項目。
+# 一項的格式：{host="<主機>", account="<帳號>", argv=["sudo", "/bin/bash", "<腳本>", "<動作>"]}
+# 動作要帶分支時 argv 最後加 "{branch}"，並加 branch_pattern="<分支樣式>"。
+ssh = []
+# X1：只允許 scp -- <source> <帳號>@<host>:<root>/<tool>/<file>、
+# ssh <host> -- mkdir -p -- <root>/<tool>、cp -- <同一檔> <同一檔>.prev-<14碼時間>、sha256sum -- <stage檔>。
+# 不允許執行上傳檔、路徑 ..、sudo、遠端 shell 或其他寫入。預設不列任何分送目標；一個目標一段：
+# [[exceptions.staging]]
+# host = "<主機>"
+# account = "<帳號>"
+# root = "<遠端的暫存目錄>"
+# source_roots = ["<本機的來源目錄>"]
