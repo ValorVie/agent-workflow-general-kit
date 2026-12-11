@@ -2,6 +2,8 @@
 
 這一頁是總清單。它回答兩件事：這套工作流要 harness 提供什麼，以及 harness 以外還要有哪些東西、各自在哪裡、怎麼取得、少了會怎樣。要換一個 harness，或把工作流搬到另一個系統時，從這一頁開始對。
 
+要換的不是 harness，而是任務系統或終端這幾層的工具時，先讀 `docs/00b-core-concepts-this-repo.md` 的對照表：最後一欄列出每一項要守住什麼。
+
 harness 指執行代理的命令列工具。來源專案主要用 Claude Code 與 Codex，另外用 agy 當工作代理。`K/` 代表主控工作流技能的根目錄 `snapshot/repo/.agents/skills/herdr-bd-workflow/`。
 
 ## 內容形式

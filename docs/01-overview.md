@@ -85,6 +85,7 @@ Beads、Herdr、Claude Code 與 Codex 是核心元件。OpenViking 是選用的�
 
 | 你要找的東西 | 在哪裡 |
 |---|---|
+| 這套工作流背後的概念、換工具時要守住什麼 | `docs/00-core-concepts.md`、`docs/00b-core-concepts-this-repo.md` |
 | 主控的流程、派工、監看、決策卡、通知模式的完整說明 | `snapshot/repo/.agents/skills/herdr-bd-workflow/SKILL.md` 與同目錄的 `references/` |
 | 上面那個技能的腳本、範本與自測 | 同目錄的 `scripts/`、`templates/`、`scripts/tests/` |
 | 專案的規則檔，分節 | `rules/project-rules/` |

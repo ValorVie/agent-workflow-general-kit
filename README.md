@@ -2,6 +2,8 @@
 
 這個 repo 收的是一套「一個人帶多個 AI 代理工作」的做法：流程、設定、腳本與說明。它寫的是裝好之後該有的樣子，以及怎麼在新機器、新專案裝出同樣的能力。內容取自一個實際在用的專案，拿掉了那個專案自己的業務規範，可以當任何類型 repo 的底。
 
+這套做法背後的概念寫在 `docs/00-core-concepts.md`，和用哪一種工具無關。這個 repo 的工具是那些概念的一種做法：現有的工具守得住同樣的概念時，不必換成這裡的；`docs/00b-core-concepts-this-repo.md` 列出這個 repo 用什麼守住每一項、換工具時要守住什麼。
+
 讀這個 repo 的主要是 AI 代理。人把 repo 交給代理，代理照說明安裝並調整設定。這裡沒有一鍵安裝的腳本：每個目標環境不一樣，由代理讀完之後照目標環境動手。
 
 ## 現在的狀態
@@ -26,17 +28,18 @@
 | 順序 | 文件 | 內容 |
 |---|---|---|
 | 1 | `AGENTS.md` | 在這個 repo 裡工作的規則 |
-| 2 | `docs/01-overview.md` | 這套工作流是什麼、名詞、repo 的地圖 |
-| 3 | `docs/16-outside-the-harness.md` | 總清單：工作流要 harness 提供什麼、harness 以外有哪幾層、每一層怎麼處理 |
-| 4 | `docs/02-capabilities.md` | 能力清單：每項能力靠哪些元件、少了會怎樣 |
-| 5 | `docs/03-components.md` | 要裝的工具與版本、要人先準備的東西 |
-| 6 | `docs/optional/README.md` | 11 個選用組的總表；使用者要哪一組，再讀那一組的 `docs/optional/<目錄名>.md` |
-| 7 | `docs/04-install-order.md`、`docs/04b-install-order-accounts-sessions.md` | 安裝順序；第二份是帳號層的排程與每個 session 要做的事 |
-| 8 | `docs/05-machine-linux.md` 或 `docs/06-machine-mac.md` | 機器層怎麼裝 |
-| 9 | `docs/07-harness-claude-code.md`、`docs/08-harness-codex.md`、`docs/09-harness-agy.md` | 用到哪個 harness 就讀哪一份。三種都不是的，讀 `docs/21-harness-contract.md`：腳本和 harness 之間交換什麼、第四種 harness 怎麼接 |
-| 10 | `docs/10-project-setup.md` | 新專案要放哪些檔、規則檔怎麼組、`rules/` 的檔放回新專案時叫什麼 |
-| 11 | `docs/11-adjustments.md`、`docs/11b-adjustments-optional.md` | 寫死的值怎麼調；第二份是選用組的 |
-| 12 | `docs/12-verify-checklist.md`、`docs/12b-verify-claude-code-hooks.md` | 裝完怎麼檢查；第二份是 Claude Code 的 hook |
+| 2 | `docs/00-core-concepts.md` | 這套工作流背後的 12 項概念，和工具無關 |
+| 3 | `docs/01-overview.md`、`docs/00b-core-concepts-this-repo.md` | 這套工作流是什麼、名詞、repo 的地圖；第二份接著寫這個 repo 用什麼守住每一項概念、給不了哪幾項 |
+| 4 | `docs/16-outside-the-harness.md` | 總清單：工作流要 harness 提供什麼、harness 以外有哪幾層、每一層怎麼處理 |
+| 5 | `docs/02-capabilities.md` | 能力清單：每項能力靠哪些元件、少了會怎樣 |
+| 6 | `docs/03-components.md` | 要裝的工具與版本、要人先準備的東西 |
+| 7 | `docs/optional/README.md` | 11 個選用組的總表；使用者要哪一組，再讀那一組的 `docs/optional/<目錄名>.md` |
+| 8 | `docs/04-install-order.md`、`docs/04b-install-order-accounts-sessions.md` | 安裝順序；第二份是帳號層的排程與每個 session 要做的事 |
+| 9 | `docs/05-machine-linux.md` 或 `docs/06-machine-mac.md` | 機器層怎麼裝 |
+| 10 | `docs/07-harness-claude-code.md`、`docs/08-harness-codex.md`、`docs/09-harness-agy.md` | 用到哪個 harness 就讀哪一份。三種都不是的，讀 `docs/21-harness-contract.md`：腳本和 harness 之間交換什麼、第四種 harness 怎麼接 |
+| 11 | `docs/10-project-setup.md` | 新專案要放哪些檔、規則檔怎麼組、`rules/` 的檔放回新專案時叫什麼 |
+| 12 | `docs/11-adjustments.md`、`docs/11b-adjustments-optional.md` | 寫死的值怎麼調；第二份是選用組的 |
+| 13 | `docs/12-verify-checklist.md`、`docs/12b-verify-claude-code-hooks.md` | 裝完怎麼檢查；第二份是 Claude Code 的 hook |
 
 兩份講來源機器，用來決定新環境要不要有對應的東西：`docs/18-machine-records.md` 是來源機器上只記錄、沒有收原檔的設定；`docs/19-worktree-cleanup.md` 是清理舊工作樹的排程，屬於選用組「排程與撈漏」。
 
@@ -46,7 +49,7 @@
 
 ## 核心
 
-核心是這套做法的主體，拿掉任何一項就不成立。每一項靠哪些檔，在 `docs/02-capabilities.md` 的「核心」與 `INDEX.tsv` 裡 `dest` 是「通用核心」的列。
+核心是這個 repo 的流程的主體，拿掉任何一項，流程就不成立。流程背後的概念在 `docs/00-core-concepts.md`，不用這裡的工具時要守住什麼在 `docs/00b-core-concepts-this-repo.md`。每一項靠哪些檔，在 `docs/02-capabilities.md` 的「核心」與 `INDEX.tsv` 裡 `dest` 是「通用核心」的列。
 
 - **開工前確認契約。** 需要追蹤的工作先寫成任務契約，使用者確認之後才動手；確認紀錄寫在任務上。機器擋的是另一件事：沒有開工紀錄的派工，開工檢查看的是任務順序與線別，不看契約有沒有確認。契約確認靠規則；啟用選用組「排程與撈漏」時，定時檢查會列出標了可開工、卻沒有確認紀錄的任務，只警告、不擋。
 - **每件工作留紀錄。** 簡報、交件報告、審查與主控的決定都寫進目標專案的紀錄目錄，跟工作一起提交。
@@ -144,7 +147,7 @@
 下面這些不在這個 repo 裡，安裝時另外取得。來源與裝法在 `docs/03-components.md`。
 
 - 至少一種 harness。來源用 Claude Code 當主控、Codex 當工作代理；不用 Codex 的機器，裝選用組「排程與撈漏」時也要有 `codex` 這個命令，不然排程安裝會停住，見 `docs/03-components.md`。
-- 四個核心元件：Beads 管任務，Herdr 管終端分頁與代理狀態，Claude Code 與 Codex 是代理本身，見 `docs/01-overview.md` 的「核心工具與記憶」。沒有 Beads 或 Herdr，流程不能運作；沒有 Codex 時要改的地方見 `docs/08-harness-codex.md` 的「不用 Codex 時」。
+- 四個核心元件：Beads 管任務，Herdr 管終端分頁與代理狀態，Claude Code 與 Codex 是代理本身，見 `docs/01-overview.md` 的「核心工具與記憶」。沒有 Beads 或 Herdr，這個 repo 的流程不能照原樣運作；沒有 Codex 時要改的地方見 `docs/08-harness-codex.md` 的「不用 Codex 時」。要改用別的工具時，先讀 `docs/00b-core-concepts-this-repo.md` 的對照表，要守住的是最後一欄；`snapshot/` 的程式是照這四個工具寫的，換了多半要自己重做。
 - 技能的分發工具 ai-dev，以及它分發的技能庫。
 - 專案層的第三方技能：來源裝了 48 個，列在 `snapshot/repo/skills-lock.json`。流程文件提到的只有 8 個，名單在 `docs/13-not-included.md`；其餘由使用者在新專案自己挑。
 - 選用組各自要準備的東西，見上面的表與 `docs/optional/`。
